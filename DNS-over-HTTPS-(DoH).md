@@ -23,8 +23,9 @@
 
 [**_Meh!_**](https://chromium-review.googlesource.com/c/chromium/src/+/1194946/8)
 
+terminal/cmd/cli:
+
 ~~~
-cli
 --enable-features="dns-over-https<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:server/https%3A%2F%2Fdoh%2Etiar%2Eapp%2Fdns-query/method/POST"
 ~~~
 
