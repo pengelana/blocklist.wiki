@@ -12,6 +12,7 @@ No Logging, No EDNS Client Subnet, DNSSEC Validation, Free!
 
 ***
 
-IPv4: 149.28.152.81 port 53 / 5003
+# DNS:
+IPv4: ****149.28.152.81 port 53 / 5003****
 
-IPv6: [2401:c080:1400:4fe6:5400:1ff:fed0:2ae3] port 53 / 5003
+IPv6: ****[2401:c080:1400:4fe6:5400:1ff:fed0:2ae3] port 53 / 5003****
