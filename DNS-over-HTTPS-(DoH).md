@@ -26,7 +26,7 @@
 
 ## Android
 
-### [Intra App- Free](https://play.google.com/store/apps/details?id=app.intra&hl=en_SG)
+### [Intra App](https://play.google.com/store/apps/details?id=app.intra&hl=en_SG)
 
 ![Imgur](https://i.imgur.com/GccGCkH.jpg)
 ![Imgur](https://i.imgur.com/YcAVmgV.jpg)
@@ -34,12 +34,12 @@
 
 ## iOS (iPhone/iPad)
 
-### [DNSCloack - Free](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
+### [DNSCloack](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
 
 ![Imgur](https://i.imgur.com/9grJVjA.jpg)
 
 
-### [Morhill DoH Switcher - Free](https://itunes.apple.com/us/app/morhill-doh-switcher/id1451319401)
+### [Morhill DoH Switcher](https://itunes.apple.com/us/app/morhill-doh-switcher/id1451319401)
 
 ![Imgur](https://i.imgur.com/rXLl8cd.png)
 
@@ -74,7 +74,7 @@ https://docs.pi-hole.net/guides/dns-over-https/
 ![Pi-hole](https://docs.pi-hole.net/images/DoHConfig.png)
 
 ## Windows
-### [Simple DNSCrypt - Free](https://simplednscrypt.org/)
+### [Simple DNSCrypt](https://simplednscrypt.org/)
 
 ![Imgur](https://i.imgur.com/8z7ikL7.png)
 
