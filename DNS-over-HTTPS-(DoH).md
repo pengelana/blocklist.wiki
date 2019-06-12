@@ -13,6 +13,8 @@
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
 * [Linux/OS X](#linuxos-x)
+  * [DNSCrypt 2](#dnscrypt-2)
+  * [Cloudflared](#cloudflared)
 * [See also](#see-also)
 
 ## Features
@@ -78,7 +80,7 @@ https://docs.pi-hole.net/guides/dns-over-https/
 
 ## Linux/OS X
 
-### [DNSCrypt 2 - Free](https://github.com/jedisct1/dnscrypt-proxy)
+### [DNSCrypt 2](https://github.com/jedisct1/dnscrypt-proxy)
 
   [Installing dnscrypt-proxy on macOS](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-macOS) 
 
