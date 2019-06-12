@@ -71,9 +71,9 @@ https://github.com/pi-hole/pi-hole/wiki/DNSCrypt-2.0
 
 https://docs.pi-hole.net/guides/dns-over-https/
 
-![Pi-hole](https://docs.pi-hole.net/images/DoHConfig.png)
-
 [dnscrypt-proxy config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
+
+![Pi-hole](https://docs.pi-hole.net/images/DoHConfig.png)
 
 ## Windows
 ### [Simple DNSCrypt](https://simplednscrypt.org/)
