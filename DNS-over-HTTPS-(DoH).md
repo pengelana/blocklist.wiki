@@ -4,10 +4,10 @@
 ## Table of Contents
 
 * [Features](#features)
+* [Android](#android)
 * [Chrome](#chrome)
 * [Firefox](#firefox)
-* [iOS](#ios)
-* [Android](#android)
+* [iOS](#ios) (iPhone/iPad)
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
 * [OSX](#osx)
@@ -18,6 +18,15 @@
 * DNSSEC Validation
 * No logs
 * Free
+
+
+## Android
+
+* [Intra App- Free](https://play.google.com/store/apps/details?id=app.intra&hl=en_SG)
+
+![Imgur](https://i.imgur.com/GccGCkH.jpg)
+![Imgur](https://i.imgur.com/YcAVmgV.jpg)
+![Imgur](https://i.imgur.com/ajiX3fb.jpg)
 
 ## Chrome
 
@@ -43,7 +52,7 @@ https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/
 ![Imgur](https://i.imgur.com/ZVots9J.jpg)
 
 
-## iOS
+## iOS (iPhone/iPad)
 
 * [DNSCloack - Free](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
 
@@ -52,14 +61,6 @@ https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/
 * [Morhill DoH Switcher - Free](https://itunes.apple.com/us/app/morhill-doh-switcher/id1451319401)
 
 ![Imgur](https://i.imgur.com/rXLl8cd.png)
-
-## Android
-
-* [Intra App- Free](https://play.google.com/store/apps/details?id=app.intra&hl=en_SG)
-
-![Imgur](https://i.imgur.com/GccGCkH.jpg)
-![Imgur](https://i.imgur.com/YcAVmgV.jpg)
-![Imgur](https://i.imgur.com/ajiX3fb.jpg)
 
 ## Pi-hole
 https://github.com/pi-hole/pi-hole/wiki/DNSCrypt-2.0
