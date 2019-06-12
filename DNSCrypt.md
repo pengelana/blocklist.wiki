@@ -68,7 +68,7 @@ add to csv file:
 ![Imgur](https://i.imgur.com/oIz8NYs.jpg)
 
 ## Linux/MacOS
-### [dnscrypt-proxy 2](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
+### [dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
 
 [dnscrypt-proxy config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
 
