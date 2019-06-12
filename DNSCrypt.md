@@ -11,8 +11,7 @@
 * [iOS (iPhone/iPad)](#ios-iphoneipad) 
 * [Android](#android)
 * [Windows](#windows)
-* [OSX](#osx)
-* [Linux](#linux)
+* [Linux/ OS X](#linuxos-x)
 * [Pi-hole](#pi-hole)
 * [See also](#see-also)
 
@@ -68,13 +67,7 @@ add to csv file:
 ![Imgur](https://i.imgur.com/U83kxJZ.jpg)
 ![Imgur](https://i.imgur.com/oIz8NYs.jpg)
 
-## OSX
-* [dnscrypt-proxy 2](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-macOS)
-
-[dnscrypt-proxy example-dnscrypt-proxy.toml](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
-
-
-## Linux
+## Linux/OS X
 * [dnscrypt-proxy 2](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
 
 [dnscrypt-proxy example-dnscrypt-proxy.toml](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
