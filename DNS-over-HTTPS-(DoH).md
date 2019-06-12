@@ -12,7 +12,7 @@
 * [Firefox](#firefox)
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
-* [Linux/OS X](#linuxos-x)
+* [Linux/MacOS](#linuxmacos)
   * [DNSCrypt 2](#dnscrypt-2)
   * [Cloudflared](#cloudflared)
 * [See also](#see-also)
@@ -78,7 +78,7 @@ https://docs.pi-hole.net/guides/dns-over-https/
 
 ![Imgur](https://i.imgur.com/8z7ikL7.png)
 
-## Linux/OS X
+## Linux/MacOS
 
 ### [DNSCrypt 2](https://github.com/jedisct1/dnscrypt-proxy)
 
