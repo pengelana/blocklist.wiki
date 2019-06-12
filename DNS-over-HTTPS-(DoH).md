@@ -12,7 +12,7 @@
 * [Firefox](#firefox)
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
-* [OSX](#osx)
+* [Linux/OS X](#linuxos-x)
 * [See also](#see-also)
 
 ## Features
@@ -24,7 +24,7 @@
 
 ## Android
 
-* [Intra App- Free](https://play.google.com/store/apps/details?id=app.intra&hl=en_SG)
+### [Intra App- Free](https://play.google.com/store/apps/details?id=app.intra&hl=en_SG)
 
 ![Imgur](https://i.imgur.com/GccGCkH.jpg)
 ![Imgur](https://i.imgur.com/YcAVmgV.jpg)
@@ -32,18 +32,18 @@
 
 ## iOS (iPhone/iPad)
 
-* [DNSCloack - Free](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
+### [DNSCloack - Free](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
 
 ![Imgur](https://i.imgur.com/9grJVjA.jpg)
 
 
-* [Morhill DoH Switcher - Free](https://itunes.apple.com/us/app/morhill-doh-switcher/id1451319401)
+### [Morhill DoH Switcher - Free](https://itunes.apple.com/us/app/morhill-doh-switcher/id1451319401)
 
 ![Imgur](https://i.imgur.com/rXLl8cd.png)
 
 ## Chrome
 
-[**_Meh!_**](https://chromium-review.googlesource.com/c/chromium/src/+/1194946/8)
+### [**_Meh!_**](https://chromium-review.googlesource.com/c/chromium/src/+/1194946/8)
 
 terminal/cmd/cli:
 
@@ -72,18 +72,18 @@ https://docs.pi-hole.net/guides/dns-over-https/
 ![Pi-hole](https://docs.pi-hole.net/images/DoHConfig.png)
 
 ## Windows
-* [Simple DNSCrypt - Free](https://simplednscrypt.org/)
+### [Simple DNSCrypt - Free](https://simplednscrypt.org/)
 
 ![Imgur](https://i.imgur.com/8z7ikL7.png)
 
-## OSX
+## Linux/OS X
 
-* DNSCrypt 2
+### [DNSCrypt 2](https://github.com/jedisct1/dnscrypt-proxy)
 
   [Installing dnscrypt-proxy on macOS](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-macOS) 
 
 
-* Cloudflared
+### [Cloudflared](https://developers.cloudflare.com/1.1.1.1/dns-over-https/cloudflared-proxy/)
 
 1) Install cloudflared using homebrew:
 
