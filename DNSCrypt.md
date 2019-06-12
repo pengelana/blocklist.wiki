@@ -52,7 +52,7 @@ add to csv file:
         
 ## Android
 
-* [AdGuard - Free](https://adguard.com/en/adguard-android/overview.html)
+* [AdGuard](https://adguard.com/en/article/adblock-for-android.html)
 
 ![Imgur](https://i.imgur.com/e5Ugxok.jpg)
 
