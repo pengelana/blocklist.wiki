@@ -73,6 +73,8 @@ https://docs.pi-hole.net/guides/dns-over-https/
 
 ![Pi-hole](https://docs.pi-hole.net/images/DoHConfig.png)
 
+[dnscrypt-proxy config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
+
 ## Windows
 ### [Simple DNSCrypt](https://simplednscrypt.org/)
 
@@ -84,6 +86,7 @@ https://docs.pi-hole.net/guides/dns-over-https/
 
   [Installing dnscrypt-proxy on macOS](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-macOS) 
 
+[dnscrypt-proxy config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
 
 ### [Cloudflared](https://developers.cloudflare.com/1.1.1.1/dns-over-https/cloudflared-proxy/)
 
