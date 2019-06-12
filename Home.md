@@ -12,7 +12,7 @@ No Logging, No EDNS Client Subnet, DNSSEC Validation, Free!
 
 ***
 
-# DNS:
+## (DNS)[https://doh.tiar.app]
 ~~~
 IPv4: 149.28.152.81 port 53 / 5003
 
