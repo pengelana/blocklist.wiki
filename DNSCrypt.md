@@ -44,7 +44,7 @@ add to csv file:
 
 ## iOS (iPhone/iPad)
 
-### [DNSCloak - Free](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
+### [DNSCloak](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
 
 ![Imgur](https://i.imgur.com/hTRFfEK.jpg)
 
@@ -61,14 +61,14 @@ add to csv file:
 
 
 ## Windows
-### [Simple DNSCrypt - Free](https://simplednscrypt.org/)
+### [Simple DNSCrypt](https://simplednscrypt.org/)
 
 ![Imgur](https://i.imgur.com/qZpajsy.jpg)
 ![Imgur](https://i.imgur.com/U83kxJZ.jpg)
 ![Imgur](https://i.imgur.com/oIz8NYs.jpg)
 
 ## Linux/OS X
-### [dnscrypt-proxy 2 - Free](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
+### [dnscrypt-proxy 2](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
 
 [dnscrypt-proxy example-dnscrypt-proxy.toml](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
 
