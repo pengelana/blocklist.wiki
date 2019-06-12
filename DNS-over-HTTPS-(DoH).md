@@ -7,7 +7,7 @@
 * [Android](#android)
 * [Chrome](#chrome)
 * [Firefox](#firefox)
-* [iOS](#ios) (iPhone/iPad)
+* [iOS (iPhone/iPad)](#ios-iphoneipad) 
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
 * [OSX](#osx)
