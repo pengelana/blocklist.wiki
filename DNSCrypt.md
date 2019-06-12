@@ -11,7 +11,7 @@
 * [iOS (iPhone/iPad)](#ios-iphoneipad) 
 * [Android](#android)
 * [Windows](#windows)
-* [Linux/ OS X](#linuxos-x)
+* [Linux/MacOS](#linuxmacos)
 * [Pi-hole](#pi-hole)
 * [See also](#see-also)
 
@@ -67,10 +67,10 @@ add to csv file:
 ![Imgur](https://i.imgur.com/U83kxJZ.jpg)
 ![Imgur](https://i.imgur.com/oIz8NYs.jpg)
 
-## Linux/OS X
+## Linux/MacOS
 ### [dnscrypt-proxy 2](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
 
-[dnscrypt-proxy example-dnscrypt-proxy.toml](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
+[Config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
 
 ## Pi-hole
 https://github.com/pi-hole/pi-hole/wiki/DNSCrypt-2.0
@@ -80,6 +80,6 @@ https://github.com/pi-hole/pi-hole/wiki/DNSCrypt
 
 ![github](https://camo.githubusercontent.com/c8ca8e0c1b79caddac3b6bc239b9ae1ed473ac2d/68747470733a2f2f69312e77702e636f6d2f70692d686f6c652e6e65742f77702d636f6e74656e742f75706c6f6164732f323031382f30352f5265637572736976655265736f6c7665722e706e673f773d3537372673736c3d31)
 
-[dnscrypt-proxy example-dnscrypt-proxy.toml](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
+[Config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
 
 ## See also
