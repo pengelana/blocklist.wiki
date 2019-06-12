@@ -8,7 +8,7 @@
 * [Usage](#usage)
   * [v1](#v1)
   * [v2](#v2)
-* [iOS](#ios)
+* [iOS (iPhone/iPad)](#ios-iphoneipad) 
 * [Android](#android)
 * [Windows](#windows)
 * [OSX](#osx)
@@ -43,7 +43,7 @@ add to csv file:
 `sdns://AQMAAAAAAAAADTE0OS4yOC4xNTIuODEg75aAZujZlPBl2D7d0xru7fVthldGPkrKR83X_pfD1PYcMi5kbnNjcnlwdC1jZXJ0LmRucy50aWFyLmFwcA`              
         
 
-## iOS
+## iOS (iPhone/iPad)
 
 * [DNSCloak - Free](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
 
