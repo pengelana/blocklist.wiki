@@ -6,8 +6,8 @@
 * [Features](#features)
 * [Android](#android)
 * [iOS (iPhone/iPad)](#ios-iphoneipad)
-  * (DNSCloack)[#dnscloak]
-  * (Morhill DoH Switcher)[mohill-doh-switcher]
+  * [DNSCloack](#dnscloak)
+  * [Morhill DoH Switcher](mohill-doh-switcher)
 * [Chrome](#chrome)
 * [Firefox](#firefox)
 * [Pi-hole](#pi-hole)
