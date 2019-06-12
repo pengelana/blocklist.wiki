@@ -57,7 +57,7 @@ https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/
 
 * [Intra App- Free](https://play.google.com/store/apps/details?id=app.intra&hl=en_SG)
 
-![Imgur](https://i.imgur.com/9emgNOk.jpg)
+![Imgur](https://i.imgur.com/GccGCkH.jpg)
 ![Imgur](https://i.imgur.com/YcAVmgV.jpg)
 ![Imgur](https://i.imgur.com/ajiX3fb.jpg)
 
