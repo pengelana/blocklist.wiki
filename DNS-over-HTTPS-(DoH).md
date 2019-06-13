@@ -14,7 +14,7 @@
 * [Windows](#windows)
 * [Linux/MacOS](#linuxmacos)
   * [dnscrypt-proxy](#dnscrypt-proxy)
-  * [Cloudflared](#cloudflared)
+  * [~~Cloudflared~~](#cloudflared)
 * [See also](#see-also)
 
 ## Features
@@ -88,35 +88,9 @@ https://docs.pi-hole.net/guides/dns-over-https/
 
 [dnscrypt-proxy config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
 
-### [Cloudflared](https://developers.cloudflare.com/1.1.1.1/dns-over-https/cloudflared-proxy/)
+### [~~Cloudflared~~](https://developers.cloudflare.com/1.1.1.1/dns-over-https/cloudflared-proxy/)
 
-1) Install cloudflared using homebrew:
-
-`brew install cloudflare/cloudflare/cloudflared`
-
-2) Create `/usr/local/etc/cloudflared/config.yaml`, with the following content
-~~~
-proxy-dns: true
-
-proxy-dns-upstream:
-    - https://doh.tiar.app/dns-query
- ~~~
-
-3) Activate cloudflared as a service
-
-`sudo cloudflared service install`
-
-4) Test
-
-`dig +short @127.0.0.1 github.com A`
-
-5) If OK, change DNS on your mac to `127.0.0.1` (System Preferences->Network->Advanced->DNS)
-
-If DNS stop working, restart the service:
-
-`sudo cloudflared service uninstall`
-
-`sudo cloudflared service install`
+[`"Content-Type", "application/dns-message"`](https://tools.ietf.org/html/rfc8484#section-6) not supported by [cloudflared](https://github.com/cloudflare/cloudflared/pull/108)
 
 
 ## See also
