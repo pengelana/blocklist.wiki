@@ -90,7 +90,7 @@ https://docs.pi-hole.net/guides/dns-over-https/
 
 ### [~~Cloudflared~~](https://developers.cloudflare.com/1.1.1.1/dns-over-https/cloudflared-proxy/)
 
-[`"Content-Type", "application/dns-message"`](https://tools.ietf.org/html/rfc8484#section-6) not supported by [cloudflared](https://github.com/cloudflare/cloudflared/pull/108)
+[`"Content-Type", "application/dns-message"`](https://tools.ietf.org/html/rfc8484#section-6) not supported by [~~cloudflared~~](https://github.com/cloudflare/cloudflared/pull/108)
 
 
 ## See also
