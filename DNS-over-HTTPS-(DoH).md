@@ -1,10 +1,6 @@
 # Name
 `https://doh.tiar.app/dns-query`
 
-~~~
-sdns://AgMAAAAAAAAACzQ1LjMyLjEwNS40ID4aGg9sU_PpekktVwhLW5gHBZ7gV6sVBYdv2D_aPbg4DGRvaC50aWFyLmFwcAovZG5zLXF1ZXJ5
-~~~
-
 ## Table of Contents
 
 * [Features](#features)
