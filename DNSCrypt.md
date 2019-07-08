@@ -31,7 +31,9 @@
 | resolver-address|`149.28.152.81`|
 | provider-key |`EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6`|
 
-add to csv file:
+https://oldwiki.archive.openwrt.org/inbox/dnscrypt
+
+add to [csv](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/v1/dnscrypt-resolvers.csv) file:
 
 `id-gmail,"id-gmail resolver","id-gmail content blocking","Singapore","",,2,yes,yes,no,149.28.152.81,2.dnscrypt-cert.dns.tiar.app,EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6,`
 
