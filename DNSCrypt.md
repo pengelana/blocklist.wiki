@@ -8,11 +8,12 @@
 * [Usage](#usage)
   * [v1](#v1)
   * [v2](#v2)
-* [iOS (iPhone/iPad)](#ios-iphoneipad) 
+
 * [Android](#android)
-* [Windows](#windows)
+* [iOS (iPhone/iPad)](#ios-iphoneipad) 
 * [Linux/MacOS](#linuxmacos)
 * [Pi-hole](#pi-hole)
+* [Windows](#windows)
 * [See also](#see-also)
 
 ## Features
@@ -42,13 +43,6 @@ add to [csv](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/v
 
 
 `sdns://AQMAAAAAAAAADTE0OS4yOC4xNTIuODEg75aAZujZlPBl2D7d0xru7fVthldGPkrKR83X_pfD1PYcMi5kbnNjcnlwdC1jZXJ0LmRucy50aWFyLmFwcA`              
-        
-
-## iOS (iPhone/iPad)
-
-### [DNSCloak](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
-
-![Imgur](https://i.imgur.com/hTRFfEK.jpg)
 
         
 ## Android
@@ -60,14 +54,12 @@ add to [csv](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/v
 #### Disable App Filters
 
 ![Imgur](https://i.imgur.com/ndQIwRs.jpg)
+       
+## iOS (iPhone/iPad)
 
+### [DNSCloak](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
 
-## Windows
-### [Simple DNSCrypt](https://simplednscrypt.org/)
-
-![Imgur](https://i.imgur.com/qZpajsy.jpg)
-![Imgur](https://i.imgur.com/U83kxJZ.jpg)
-![Imgur](https://i.imgur.com/oIz8NYs.jpg)
+![Imgur](https://i.imgur.com/hTRFfEK.jpg)
 
 ## Linux/MacOS
 ### [dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
@@ -83,5 +75,11 @@ https://github.com/pi-hole/pi-hole/wiki/DNSCrypt
 
 ![github](https://camo.githubusercontent.com/c8ca8e0c1b79caddac3b6bc239b9ae1ed473ac2d/68747470733a2f2f69312e77702e636f6d2f70692d686f6c652e6e65742f77702d636f6e74656e742f75706c6f6164732f323031382f30352f5265637572736976655265736f6c7665722e706e673f773d3537372673736c3d31)
 
+## Windows
+### [Simple DNSCrypt](https://simplednscrypt.org/)
+
+![Imgur](https://i.imgur.com/qZpajsy.jpg)
+![Imgur](https://i.imgur.com/U83kxJZ.jpg)
+![Imgur](https://i.imgur.com/oIz8NYs.jpg)
 
 ## See also
