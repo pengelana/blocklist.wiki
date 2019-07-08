@@ -10,11 +10,11 @@
   * [Morhill DoH Switcher](#morhill-doh-switcher)
 * [Chrome](#chrome)
 * [Firefox](#firefox)
-* [Pi-hole](#pi-hole)
-* [Windows](#windows)
 * [Linux/MacOS](#linuxmacos)
   * [dnscrypt-proxy](#dnscrypt-proxy)
   * [~~Cloudflared~~](#cloudflared)
+* [Pi-hole](#pi-hole)
+* [Windows](#windows)
 * [See also](#see-also)
 
 ## Features
@@ -66,6 +66,18 @@ https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/
 
 ![Imgur](https://i.imgur.com/ZVots9J.jpg)
 
+## Linux/MacOS
+
+### [dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy)
+
+  [Installing dnscrypt-proxy on macOS](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-macOS) 
+
+[dnscrypt-proxy config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
+
+### [~~Cloudflared~~](https://developers.cloudflare.com/1.1.1.1/dns-over-https/cloudflared-proxy/)
+
+[`"Content-Type", "application/dns-message"`](https://tools.ietf.org/html/rfc8484#section-6) not supported by [~~cloudflared~~](https://github.com/cloudflare/cloudflared/pull/108)
+
 ## Pi-hole
 https://github.com/pi-hole/pi-hole/wiki/DNSCrypt-2.0
 
@@ -79,18 +91,6 @@ https://docs.pi-hole.net/guides/dns-over-https/
 ### [Simple DNSCrypt](https://simplednscrypt.org/)
 
 ![Imgur](https://i.imgur.com/8z7ikL7.png)
-
-## Linux/MacOS
-
-### [dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy)
-
-  [Installing dnscrypt-proxy on macOS](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-macOS) 
-
-[dnscrypt-proxy config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
-
-### [~~Cloudflared~~](https://developers.cloudflare.com/1.1.1.1/dns-over-https/cloudflared-proxy/)
-
-[`"Content-Type", "application/dns-message"`](https://tools.ietf.org/html/rfc8484#section-6) not supported by [~~cloudflared~~](https://github.com/cloudflare/cloudflared/pull/108)
 
 
 ## See also
