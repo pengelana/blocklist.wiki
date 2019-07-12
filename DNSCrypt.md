@@ -12,6 +12,7 @@
 * [Android](#android)
 * [iOS (iPhone/iPad)](#ios-iphoneipad) 
 * [Linux/MacOS](#linuxmacos)
+* [OpenWrt](#openwrt)
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
 * [See also](#see-also)
@@ -63,6 +64,20 @@ add to [csv](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/v
 
 ## Linux/MacOS
 ### [dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
+
+[dnscrypt-proxy config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
+
+## OpenWrt
+### dnscrypt-proxy v1
+[dnscrypt-proxy v1](https://oldwiki.archive.openwrt.org/inbox/dnscrypt)
+
+1) copy [csv](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/v1/dnscrypt-resolvers.csv) to /usr/share/dnscrypt-proxy/dnscrypt-resolvers.csv
+2) update /etc/config/[dnscrypt-proxy](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/v1/dnscrypt-proxy)
+3) update /etc/[rc.local](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/v1/rc.local)
+
+
+### dnscrypt-proxy v2
+[dnscrypt-proxy v2](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-on-OpenWRT) 
 
 [dnscrypt-proxy config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
 
