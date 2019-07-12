@@ -13,6 +13,7 @@
 * [Linux/MacOS](#linuxmacos)
   * [dnscrypt-proxy](#dnscrypt-proxy)
   * [~~Cloudflared~~](#cloudflared)
+* [OpenWRT](#openwrt)
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
 * [See also](#see-also)
@@ -77,6 +78,11 @@ https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/
 ### [~~Cloudflared~~](https://developers.cloudflare.com/1.1.1.1/dns-over-https/cloudflared-proxy/)
 
 [`"Content-Type", "application/dns-message"`](https://tools.ietf.org/html/rfc8484#section-6) not supported by [~~cloudflared~~](https://github.com/cloudflare/cloudflared/pull/108)
+
+## OpenWRT
+* [dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-on-OpenWRT) 
+[dnscrypt-proxy config file](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/example-dnscrypt-proxy.toml)
+
 
 ## Pi-hole
 https://github.com/pi-hole/pi-hole/wiki/DNSCrypt-2.0
