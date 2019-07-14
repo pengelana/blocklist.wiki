@@ -11,6 +11,8 @@
 
 * [Android](#android)
 * [iOS (iPhone/iPad)](#ios-iphoneipad) 
+   * [DNSCloack](#dnscloak)
+   * [Adguard Pro](#adguard-pro)
 * [Linux/MacOS](#linuxmacos)
 * [OpenWrt](#openwrt)
 * [Pi-hole](#pi-hole)
@@ -61,6 +63,34 @@ add to [csv](https://github.com/pengelana/blocklist/blob/master/dnscrypt-proxy/v
 ### [DNSCloak](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
 
 ![Imgur](https://i.imgur.com/hTRFfEK.jpg)
+
+### [Adguard Pro](https://apps.apple.com/us/app/adguard-pro-adblock/id1126386264)
+* From main secreen, tap DNS Settings
+* Scroll to the end of ENCRYPTED DNS SERVERS
+* tap Add Custom..
+
+![Imgur](https://i.imgur.com/WaRoonE.jpg)
+
+Add below info:
+
+- Name: `dnscrypt.tiar.app`
+- Provider: `2.dnscrypt-cert.dns.tiar.app`
+- Address: `149.28.152.81`
+- Public Key: `EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6`
+
+![Imgur](https://i.imgur.com/eg94pZq.png)
+
+* tap Done
+* Select `dnscrypt.tiar.app` then tap `< Adguard Pro` to go back to main screen
+
+* tap Filters, then disable all the filters
+* tap `< Adguard Pro` to go back to main screen
+
+![Imgur](https://i.imgur.com/5FRQk5H.png)
+
+* tap button on the right of the Status to enable `dnscrypt.tiar.app` 
+
+![Imgur](https://i.imgur.com/nBviftv.png)
 
 ## Linux/MacOS
 ### [dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
