@@ -3,12 +3,10 @@
 
 ## Table of Contents
 
-* [Description](#description)
 * [Features](#features)
 * [Usage](#usage)
   * [v1](#v1)
   * [v2](#v2)
-
 * [Android](#android)
 * [iOS (iPhone/iPad)](#ios-iphoneipad) 
    * [DNSCloack](#dnscloak)
