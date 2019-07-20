@@ -14,8 +14,8 @@ No Logging, No EDNS Client Subnet, DNSSEC Validation, Free!
 
 # [DNS](https://doh.tiar.app)
 ~~~
-   #### IPv4: 149.28.152.81 @53 / @5003
-   #### IPv6: 2401:c080:1400:4fe6:5400:1ff:fed0:2ae3 @53 / @5003
+  IPv4: 149.28.152.81 @53 / @5003
+  IPv6: 2401:c080:1400:4fe6:5400:1ff:fed0:2ae3 @53 / @5003
 ~~~
 ***
 
