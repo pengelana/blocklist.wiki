@@ -30,14 +30,14 @@
 | param         | value         |
 | ------------- |-------------  |
 | provider-name|`2.dnscrypt-cert.dns.tiar.app`|
-| resolver-address|`149.28.152.81`|
+| resolver-address|`174.138.29.175`|
 | provider-key |`EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6`|
 
 https://oldwiki.archive.openwrt.org/inbox/dnscrypt
 
 [configuration file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v1)
 
-`id-gmail,"id-gmail resolver","id-gmail content blocking","Singapore","",,2,yes,yes,no,149.28.152.81,2.dnscrypt-cert.dns.tiar.app,EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6,`
+`id-gmail,"id-gmail resolver","id-gmail content blocking","Singapore","",,2,yes,yes,no,174.138.29.175,2.dnscrypt-cert.dns.tiar.app,EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6,`
 
 
 ### v2:
@@ -73,7 +73,7 @@ Add below info:
 
 - Name: `dnscrypt.tiar.app`
 - Provider: `2.dnscrypt-cert.dns.tiar.app`
-- Address: `149.28.152.81`
+- Address: `174.138.29.175`
 - Public Key: `EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6`
 
 ![Imgur](https://i.imgur.com/eg94pZq.png)
