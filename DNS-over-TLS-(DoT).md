@@ -1,9 +1,9 @@
 # Name
 * `dot.tiar.app`
 
-* `IPv4: 45.32.105.4 - Port 853`
+* `IPv4: 174.138.29.175 - Port 853`
 
-* `IPv6: 2001:19f0:4400:7bcc:5400:1ff:fed1:8599 - Port 853`
+* `IPv6: 2400:6180:0:d0::5f73:4001 - Port 853`
 
 ## Table of Contents
 
@@ -31,14 +31,14 @@
 
 ### IPv4
 ~~~~
-- address_data: 45.32.105.4       
+- address_data: 174.138.29.175       
   tls_auth_name: "dot.tiar.app"    
   tls_port: 853`    
 ~~~~
 
 ### IPv6
 ~~~
-  - address_data: 2001:19f0:4400:7bcc:5400:1ff:fed1:8599 
+  - address_data: 2400:6180:0:d0::5f73:4001 
     tls_auth_name: "dot.tiar.app" 
     tls_port: 853
 ~~~
@@ -54,8 +54,8 @@
    name: "."
    forward-first: yes
    forward-tls-upstream: yes
-   forward-addr: 45.32.105.4@853 #dot.tiar.app
-   forward-addr: 2001:19f0:4400:7bcc:5400:1ff:fed1:8599@853 #dot.tiar.app IPv6
+   forward-addr: 174.138.29.175@853 #dot.tiar.app
+   forward-addr: 2400:6180:0:d0::5f73:4001@853 #dot.tiar.app IPv6
 ~~~
 
 ## [GL.iNet](https://www.gl-inet.com/products/gl-ar750s/) Router
