@@ -76,7 +76,7 @@ Add below info:
 - Address: `174.138.21.128`
 - Public Key: `EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6`
 
-![Imgur](https://i.imgur.com/eg94pZq.png)
+![Imgur](https://i.imgur.com/BdOexdm.jpg)
 
 * tap Done
 * Select `dnscrypt.tiar.app` then tap `< Adguard Pro` to go back to main screen
