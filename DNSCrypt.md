@@ -124,5 +124,3 @@ https://github.com/pi-hole/pi-hole/wiki/DNSCrypt
 ![Imgur](https://i.imgur.com/qZpajsy.jpg)
 ![Imgur](https://i.imgur.com/U83kxJZ.jpg)
 ![Imgur](https://i.imgur.com/oIz8NYs.jpg)
-
-## See also
