@@ -101,5 +101,4 @@ https://docs.pi-hole.net/guides/dns-over-https/
 ![Imgur](https://i.imgur.com/8z7ikL7.png)
 
 
-## See also
 
