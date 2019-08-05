@@ -1,9 +1,9 @@
 # Name
 * `dot.tiar.app`
 
-* `IPv4: 174.138.29.175 - Port 853`
+* `IPv4: 174.138.29.175 - port 853`
 
-* `IPv6: 2400:6180:0:d0::5f73:4001 - Port 853`
+* `IPv6: 2400:6180:0:d0::5f73:4001 - port 853`
 
 ## Table of Contents
 
