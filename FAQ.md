@@ -48,7 +48,7 @@ Tuhan Yang Maha Kuasa.
 ## Yang bikin Tiarap katanya orang Indonesia?
 **FITNAH!**
 
-## Trus kenapa _@pengelana_ sering posting Tiarap di twitter/facebook?
+## Trus kenapa _@pengelana_ sering posting Tiarap di twitter?
 @pengelana itu cuma _cheerleader_ & tidak mengerti apa-apa, seperti kata pepatah: `tong kosong nyaring bunyinya` - `BaCOT (Banyak BaCOT)`
 
 ## Aman gak pake Tiarap di Ponsel?
