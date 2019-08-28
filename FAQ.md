@@ -21,7 +21,7 @@ tentu saja!
 ## Tiarap katanya bisa hemat paket data, benarkah demikian?
 Paket data udah murah banget, masih perlu dihemat lagi? hamburkan!
 
-## Siapa pemilik tiarap?
+## Siapa pemilik Tiarap?
 Tuhan Yang Maha Kuasa.
 
 ## Trus kenapa _@pengelana_ sering posting Tiarap di twitter/facebook?
