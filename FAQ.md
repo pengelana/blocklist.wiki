@@ -27,6 +27,9 @@ Paket data udah murah banget, masih perlu dihemat lagi? Hamburkan!
 ## Siapa pemilik Tiarap?
 Tuhan Yang Maha Kuasa.
 
+## Yang bikin Tiarap katanya orang Indonesia?
+**FITNAH!**
+
 ## Trus kenapa _@pengelana_ sering posting Tiarap di twitter/facebook?
 @pengelana itu cuma _cheerleader_ & tidak mengerti apa-apa, seperti kata pepatah: `tong kosong nyaring bunyinya` - `BaCOT (Banyak BaCOT)`
 
@@ -44,7 +47,7 @@ Lo ada liat logo halal?
 
 ## Katanya Tiarap lebih kencang dari Google & Cloudflare?
 
-_*HOAX*_
+_**HOAX**_
 
 ## Gimana cara penggunaannya?
 Silkan baca [disini](https://github.com/pengelana/blocklist/wiki).
