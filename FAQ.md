@@ -48,3 +48,6 @@ _*HOAX*_
 
 ## Gimana cara penggunaannya?
 Silkan baca [disini](https://github.com/pengelana/blocklist/wiki).
+
+## Kami tidak percaya pada semua jawaban di atas.
+Memang sudah seharusnya hanya percaya kepada Tuhan Yang Esa.
