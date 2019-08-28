@@ -35,3 +35,6 @@ Tentu saja tidak, kebetulan saja blokir kominfo lewat DNS. [(200M sia-sia!)](htt
 
 ## Tiarap _block_ konten pornografi?
 Urusan moral lo bukan urusan kami.
+
+## Gimana cara Tiarap?
+Silkan baca [disini](https://github.com/pengelana/blocklist/wiki).
