@@ -59,7 +59,7 @@ Tuhan Yang Maha Kuasa.
 @pengelana itu cuma _cheerleader_ & tidak mengerti apa-apa, mohon dimaklumi: `tong kosong nyaring bunyinya` a.k.a `BACOT (BAnyak BaCOT)`
 
 ## Aman gak pake Tiarap di Ponsel?
-Kalau mau aman jangan pakai Android.
+Kalau mau aman jangan pakai Internet.
 
 ## Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?
 Tentu saja tidak [(200M sia-sia!)](https://kominfo.go.id/content/detail/10860/kominfo-umumkan-pemenang-tender-mesin-sensor-internet-rp-211-miliar/0/sorotan_media)
