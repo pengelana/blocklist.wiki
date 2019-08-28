@@ -1,5 +1,23 @@
 # Frequently Asked Questions 
 
+* [Apa itu Tiarap?](#apa-itu-tiarap)
+* [DNS Resolver itu apa?](#dns-resolver-itu-apa)
+* [Tiarap _block_ iklan?](#tiarap-block-iklan)
+* [Kenapa _block_ tracker?](#kenapa-block-tracker)
+* [Ada berapa banyak tracker yang di-_block_ Tiarap?](#ada-berapa-banyak-tracker-yang-di-block-tiarap)
+* [Tapi kok iklan ikut ke-block?](#tapi-kok-iklan-ikut-ke-block)
+* [Tiarap _block_ malware?](#tiarap-block-malware)
+* [Tiarap katanya bisa hemat paket data, benarkah demikian?](#tiarap-katanya-bisa-hemat-paket-data-benarkah-demikian)
+* [Siapa pemilik Tiarap?](#siapa-pemilik-tiarap)
+* [Yang bikin Tiarap katanya orang Indonesia?](#yang-bikin-tiarap-katanya-orang-indonesia)
+* [Trus kenapa _@pengelana_ sering posting Tiarap di twitter?](#trus-kenapa-pengelana-sering-posting-tiarap-di-twitter)
+* [Aman gak pake Tiarap di Ponsel?](#aman-gak-pake-tiarap-di-ponsel)
+* [Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?](#apakah-tujuan-tiarap-buat-bypass-blokir-kominfo)
+* [Tiarap _block_ konten pornografi?](#tiarap-block-konten-pornografi)
+* [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
+* [Katanya Tiarap lebih kencang dari Google & Cloudflare?](#katanya-tiarap-lebih-kencang-dari-google--cloudflare)
+* [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
+* [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
 ## Apa itu Tiarap?
 Tiarap itu DNS Resolver.
 
@@ -33,7 +51,7 @@ Tuhan Yang Maha Kuasa.
 ## Trus kenapa _@pengelana_ sering posting Tiarap di twitter/facebook?
 @pengelana itu cuma _cheerleader_ & tidak mengerti apa-apa, seperti kata pepatah: `tong kosong nyaring bunyinya` - `BaCOT (Banyak BaCOT)`
 
-## Aman gak pake Tiarap di _mobile phone_?
+## Aman gak pake Tiarap di Ponsel?
 Kalau mau aman jangan pakai Android.
 
 ## Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?
