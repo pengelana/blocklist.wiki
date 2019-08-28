@@ -9,7 +9,7 @@
 
 * [Apa itu Tiarap?](#apa-itu-tiarap)
 * [DNS Resolver itu apa?](#dns-resolver-itu-apa)
-* [Tiarap _block_ iklan?](#tiarap-block-iklan)
+* [Apakah Tiarap nge-_block_ iklan?](#apakah-tiarap-nge-block-iklan)
 * [Kenapa _block_ _tracker_?](#kenapa-block-tracker)
 * [Ada berapa banyak _tracker_ yang di-_block_ Tiarap?](#ada-berapa-banyak-tracker-yang-di-block-tiarap)
 * [Tapi kok iklan ikut ke-_block_?](#tapi-kok-iklan-ikut-ke-block)
@@ -20,9 +20,9 @@
 * [Trus kenapa _@pengelana_ sering posting Tiarap di twitter?](#trus-kenapa-pengelana-sering-posting-tiarap-di-twitter)
 * [Aman gak pake Tiarap di Ponsel?](#aman-gak-pake-tiarap-di-ponsel)
 * [Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?](#apakah-tujuan-tiarap-buat-bypass-blokir-kominfo)
-* [Tiarap _block_ konten pornografi?](#tiarap-block-konten-pornografi)
+* [Tiarap nge-_block_ konten pornografi?](#tiarap-nge-block-konten-pornografi)
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
-* [Katanya Tiarap lebih kencang dari Google & Cloudflare?](#katanya-tiarap-lebih-kencang-dari-google--cloudflare)
+* [Katanya Tiarap lebih bagus dari Google & Cloudflare?](#katanya-tiarap-lebih-bagus-dari-google--cloudflare)
 * [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
 * [Boleh tau password admin Tiarap?](#boleh-tau-password-admin-tiarap)
 * [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
@@ -33,11 +33,11 @@ Tiarap itu DNS Resolver.
 ## DNS Resolver itu apa?
 Silakan baca [disini](https://www.google.com/search?&q=dns+itu+apa+sih), katanya kalo rajin membaca bisa cepat pandai.
 
-## Tiarap _block_ iklan?
-Enggak, Tiarap hanya _block_ _tracker_.
+## Apakah Tiarap nge-_block_ iklan?
+Enggak, Tiarap hanya nge-_block_ _tracker_.
 
 ## Kenapa _block_ _tracker_?
-Elo gak mau kan lagi googling tukang AC, tau-tau muka tukang AC-nya nongol di facebook atau instagram (`hellooooooo doubleclick.net!`).
+Elo enggak mau kan lagi googling tukang AC (_Air Conditioners_), tau-tau muka tukang AC-nya nongol di facebook atau instagram (`hellooooooow doubleclick.net!`).
 
 ## Ada berapa banyak _tracker_ yang di-_block_ Tiarap?
 Sampai hari ini: `145971 unique domain (2019-Aug-28 21:05 SGT)`
@@ -64,15 +64,15 @@ Tolong jangan di-_dengerin_ orang itu, dia tidak mengerti apa-apa, mohon dimaklu
 Kalau mau aman jangan pakai Internet.
 
 ## Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?
-Tentu saja tidak [(200M sia-sia!)](https://kominfo.go.id/content/detail/10860/kominfo-umumkan-pemenang-tender-mesin-sensor-internet-rp-211-miliar/0/sorotan_media)
+Tentu saja tidak. [(200M sia-sia!)](https://kominfo.go.id/content/detail/10860/kominfo-umumkan-pemenang-tender-mesin-sensor-internet-rp-211-miliar/0/sorotan_media)
 
-## Tiarap _block_ konten pornografi?
+## Tiarap nge-_block_ konten pornografi?
 Kami tidak mengurusi moral orang lain.
 
 ## Tiarap itu halal atau haram?
-Ada liat logo halal?
+Ada kelihatan logo halal?
 
-## Katanya Tiarap lebih kencang dari Google & Cloudflare?
+## Katanya Tiarap lebih bagus dari Google & Cloudflare?
 
 `Hoax!`
 
@@ -84,4 +84,4 @@ Silakan baca [disini](https://github.com/pengelana/blocklist/wiki), katanya kalo
 Ada di header HTTP `https://doh.tiar.app`
 
 ## Kami tidak percaya pada semua jawaban di atas.
-Memang sudah seharusnya hanya percaya kepada Tuhan Yang Esa.
+Memang sudah seharusnya, percaya hanya kepada Tuhan Yang Esa.
