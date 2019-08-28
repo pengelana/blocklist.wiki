@@ -43,7 +43,7 @@ Tentu saja tidak [(200M sia-sia!)](https://kominfo.go.id/content/detail/10860/ko
 Urusan moral lo bukan urusan kami.
 
 ## Tiarap itu halal atau haram?
-Lo ada liat logo halal?
+Ada liat logo halal?
 
 ## Katanya Tiarap lebih kencang dari Google & Cloudflare?
 
