@@ -16,10 +16,10 @@ Elo gak mau kan lagi googling tukang AC, tau-tau muka tukang AC-nya nongol di fa
 Sampai hari ini: 145971 domain (2019-Aug-28 21:05 SGT)
 
 ## Tapi kok iklan ikut ke-block?
-itu kebetulan saja.
+Itu kebetulan saja.
 
 ## Tiarap _block_ malware?
-tentu saja!
+Tentu saja!
 
 ## Tiarap katanya bisa hemat paket data, benarkah demikian?
 Paket data udah murah banget, masih perlu dihemat lagi? Hamburkan!
