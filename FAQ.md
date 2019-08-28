@@ -40,7 +40,7 @@ Kalau mau aman jangan pakai Android.
 Tentu saja tidak [(200M sia-sia!)](https://kominfo.go.id/content/detail/10860/kominfo-umumkan-pemenang-tender-mesin-sensor-internet-rp-211-miliar/0/sorotan_media).
 
 ## Tiarap _block_ konten pornografi?
-Urusan moral lo bukan urusan kami.
+Kami tidak mengurusi moral orang lain.
 
 ## Tiarap itu halal atau haram?
 Ada liat logo halal?
