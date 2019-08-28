@@ -24,7 +24,7 @@
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
 * [Katanya Tiarap lebih kencang dari Google & Cloudflare?](#katanya-tiarap-lebih-kencang-dari-google--cloudflare)
 * [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
-* [Boleh tau password admin Tiarap?](#boleh-tau-password-adminnya-tiarap)
+* [Boleh tau password admin Tiarap?](#boleh-tau-password-admin-tiarap)
 * [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
 
 ## Apa itu Tiarap?
