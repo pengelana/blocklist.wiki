@@ -1,5 +1,12 @@
 # Frequently Asked Questions 
 
+
+***
+
+![XKCD](https://imgs.xkcd.com/comics/branding.png)
+
+***
+
 * [Apa itu Tiarap?](#apa-itu-tiarap)
 * [DNS Resolver itu apa?](#dns-resolver-itu-apa)
 * [Tiarap _block_ iklan?](#tiarap-block-iklan)
