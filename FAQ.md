@@ -40,7 +40,7 @@ Enggak, Tiarap hanya _block_ _tracker_.
 Elo gak mau kan lagi googling tukang AC, tau-tau muka tukang AC-nya nongol di facebook atau instagram (`hellooooooo doubleclick.net!`).
 
 ## Ada berapa banyak _tracker_ yang di-_block_ Tiarap?
-Sampai hari ini: 145971 domain (2019-Aug-28 21:05 SGT)
+Sampai hari ini: `145971 unique domain (2019-Aug-28 21:05 SGT)`
 
 ## Tapi kok iklan ikut ke-_block_?
 Itu kebetulan saja.
