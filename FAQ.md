@@ -49,7 +49,7 @@ Tuhan Yang Maha Kuasa.
 **FITNAH!**
 
 ## Trus kenapa _@pengelana_ sering posting Tiarap di twitter?
-@pengelana itu cuma _cheerleader_ & tidak mengerti apa-apa, seperti kata pepatah: `tong kosong nyaring bunyinya` - `BaCOT (Banyak BaCOT)`
+@pengelana itu cuma _cheerleader_ & tidak mengerti apa-apa, mohon dimaklumi: `tong kosong nyaring bunyinya` a.k.a `BaCOT (Banyak BaCOT)`
 
 ## Aman gak pake Tiarap di Ponsel?
 Kalau mau aman jangan pakai Android.
