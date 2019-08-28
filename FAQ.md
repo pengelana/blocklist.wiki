@@ -24,7 +24,9 @@
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
 * [Katanya Tiarap lebih kencang dari Google & Cloudflare?](#katanya-tiarap-lebih-kencang-dari-google--cloudflare)
 * [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
+* [Boleh tau password adminnya Tiarap?](#boleh-tau-password-adminnya-tiarap)
 * [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
+
 ## Apa itu Tiarap?
 Tiarap itu DNS Resolver.
 
@@ -76,6 +78,10 @@ Ada liat logo halal?
 
 ## Gimana cara penggunaannya?
 Silakan baca [disini](https://github.com/pengelana/blocklist/wiki), katanya kalo rajin membaca bisa.. ah sudahlah!
+
+## Boleh tau password adminnya Tiarap?
+
+Coba _check_ header HTTP `https://doh.tiar.app`
 
 ## Kami tidak percaya pada semua jawaban di atas.
 Memang sudah seharusnya hanya percaya kepada Tuhan Yang Esa.
