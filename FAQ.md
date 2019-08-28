@@ -19,7 +19,7 @@ itu kebetulan saja.
 tentu saja!
 
 ## Tiarap katanya bisa hemat paket data, benarkah demikian?
-Paket data udah murah banget, masih perlu dihemat lagi? hamburkan!
+Paket data udah murah banget, masih perlu dihemat lagi? Hamburkan!
 
 ## Siapa pemilik Tiarap?
 Tuhan Yang Maha Kuasa.
@@ -28,7 +28,7 @@ Tuhan Yang Maha Kuasa.
 @pengelana itu cuma _cheerleader_ & tidak mengerti apa-apa, seperti kata pepatah: `tong kosong nyaring bunyinya` - `BaCOT (Banyak BaCOT)`
 
 ## Aman gak pake Tiarap di _mobile phone_?
-Kalau aman jangan pakai Android.
+Kalau mau aman jangan pakai Android.
 
 ## Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?
 Tentu saja tidak, kebetulan saja blokir kominfo lewat DNS. [(200M sia-sia!)](https://kominfo.go.id/content/detail/10860/kominfo-umumkan-pemenang-tender-mesin-sensor-internet-rp-211-miliar/0/sorotan_media)
