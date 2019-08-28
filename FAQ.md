@@ -42,5 +42,9 @@ Urusan moral lo bukan urusan kami.
 ## Tiarap itu halal atau haram?
 Lo ada liat logo halal?
 
+## Katanya Tiarap lebih kencang dari Google & Cloudflare?
+
+_*HOAX*_
+
 ## Gimana cara penggunaannya?
 Silkan baca [disini](https://github.com/pengelana/blocklist/wiki).
