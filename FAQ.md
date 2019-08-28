@@ -37,7 +37,7 @@ Tuhan Yang Maha Kuasa.
 Kalau mau aman jangan pakai Android.
 
 ## Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?
-Tentu saja tidak [(200M sia-sia!)](https://kominfo.go.id/content/detail/10860/kominfo-umumkan-pemenang-tender-mesin-sensor-internet-rp-211-miliar/0/sorotan_media).
+Tentu saja tidak [(200M sia-sia!)](https://kominfo.go.id/content/detail/10860/kominfo-umumkan-pemenang-tender-mesin-sensor-internet-rp-211-miliar/0/sorotan_media)
 
 ## Tiarap _block_ konten pornografi?
 Kami tidak mengurusi moral orang lain.
