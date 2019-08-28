@@ -10,7 +10,7 @@ Silakan baca [disini](https://www.google.com/search?&q=dns+itu+apa+sih), katanya
 Enggak, Tiarap hanya _block_ _tracker_.
 
 ## Kenapa _block_ tracker?
-Elo gak mau kan lagi googling tukang AC, tau-tau muka tukang AC-nya nongol di facebook atau instagram, (`hellooooooo doubleclick.net!`).
+Elo gak mau kan lagi googling tukang AC, tau-tau muka tukang AC-nya nongol di facebook atau instagram (`hellooooooo doubleclick.net!`).
 
 ## Ada berapa banyak tracker yang di-_block_ Tiarap?
 Sampai hari ini: 145971 domain (2019-Aug-28 21:05 SGT)
