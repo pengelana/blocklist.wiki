@@ -10,10 +10,10 @@
 * [Apa itu Tiarap?](#apa-itu-tiarap)
 * [DNS Resolver itu apa?](#dns-resolver-itu-apa)
 * [Tiarap _block_ iklan?](#tiarap-block-iklan)
-* [Kenapa _block_ tracker?](#kenapa-block-tracker)
-* [Ada berapa banyak tracker yang di-_block_ Tiarap?](#ada-berapa-banyak-tracker-yang-di-block-tiarap)
-* [Tapi kok iklan ikut ke-block?](#tapi-kok-iklan-ikut-ke-block)
-* [Tiarap _block_ malware?](#tiarap-block-malware)
+* [Kenapa _block_ _tracker_?](#kenapa-block-tracker)
+* [Ada berapa banyak _tracker_ yang di-_block_ Tiarap?](#ada-berapa-banyak-tracker-yang-di-block-tiarap)
+* [Tapi kok iklan ikut ke-_block_?](#tapi-kok-iklan-ikut-ke-block)
+* [Tiarap _block_ _Malware_?](#tiarap-block-malware)
 * [Tiarap katanya bisa hemat paket data, benarkah demikian?](#tiarap-katanya-bisa-hemat-paket-data-benarkah-demikian)
 * [Siapa pemilik Tiarap?](#siapa-pemilik-tiarap)
 * [Yang bikin Tiarap katanya orang Indonesia?](#yang-bikin-tiarap-katanya-orang-indonesia)
@@ -34,17 +34,17 @@ Silakan baca [disini](https://www.google.com/search?&q=dns+itu+apa+sih), katanya
 ## Tiarap _block_ iklan?
 Enggak, Tiarap hanya _block_ _tracker_.
 
-## Kenapa _block_ tracker?
+## Kenapa _block_ _tracker_?
 Elo gak mau kan lagi googling tukang AC, tau-tau muka tukang AC-nya nongol di facebook atau instagram (`hellooooooo doubleclick.net!`).
 
-## Ada berapa banyak tracker yang di-_block_ Tiarap?
+## Ada berapa banyak _tracker_ yang di-_block_ Tiarap?
 Sampai hari ini: 145971 domain (2019-Aug-28 21:05 SGT)
 
-## Tapi kok iklan ikut ke-block?
+## Tapi kok iklan ikut ke-_block_?
 Itu kebetulan saja.
 
-## Tiarap _block_ malware?
-Tentu saja!
+## Tiarap _block_ _Malware_?
+itu sudah!
 
 ## Tiarap katanya bisa hemat paket data, benarkah demikian?
 Paket data udah murah banget, masih perlu dihemat lagi? Hamburkan!
@@ -75,7 +75,7 @@ Ada liat logo halal?
 _**HOAX**_
 
 ## Gimana cara penggunaannya?
-Silkan baca [disini](https://github.com/pengelana/blocklist/wiki).
+Silakan baca [disini](https://github.com/pengelana/blocklist/wiki), katanya kalo rajin membaca bisa.. ah sudahlah!
 
 ## Kami tidak percaya pada semua jawaban di atas.
 Memang sudah seharusnya hanya percaya kepada Tuhan Yang Esa.
