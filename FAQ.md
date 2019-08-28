@@ -81,7 +81,7 @@ Silakan baca [disini](https://github.com/pengelana/blocklist/wiki), katanya kalo
 
 ## Boleh tau password adminnya Tiarap?
 
-Coba _check_ header HTTP `https://doh.tiar.app`
+Coba _check_ header HTTP `https://doh.tiar.app/password`
 
 ## Kami tidak percaya pada semua jawaban di atas.
 Memang sudah seharusnya hanya percaya kepada Tuhan Yang Esa.
