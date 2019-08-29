@@ -46,7 +46,7 @@ Sampai hari ini: `145971 unique domain (2019-Aug-28 21:05 SGT)`
 Itu kebetulan saja.
 
 ## Tiarap _block_ _Malware_?
-`"itu sudah!"`
+[`"itu sudah!"`](https://www.quora.com/What-does-itu-sudah-mean-in-Indonesian-Papua-language)
 
 ## Tiarap katanya bisa hemat paket data, benarkah demikian?
 Paket data udah murah banget, masih perlu dihemat lagi? Hamburkan!
