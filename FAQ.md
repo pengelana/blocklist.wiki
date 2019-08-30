@@ -82,10 +82,10 @@ Silakan baca [disini](https://github.com/pengelana/blocklist/wiki), katanya kalo
 
 ## Apakah Tiarap gratis?
 Tergantung interpretasi Anda terhadap pernyataan berikut:
-~~~
-You must pay for everything in this world, one way and another.
-There is nothing free except the grace of God.
-~~~
+
+`
+You must pay for everything in this world, one way and another. There is nothing free except the grace of God.
+`
 
 ## Boleh tau password admin Tiarap?
 
