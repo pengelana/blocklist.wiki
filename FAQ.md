@@ -84,7 +84,7 @@ Silakan baca [disini](https://github.com/pengelana/blocklist/wiki), katanya kalo
 
 ## Kenapa pakai Tiarap dari Indihome, tetap enggak bisa buka Netflix?
 
-Kata orang-orang Admin Telkom belum lulus _basic routing_.
+Kata orang-orang adminnya belum lulus _basic routing_.
 
 ## Apakah Tiarap gratis?
 Tergantung interpretasi Anda terhadap kutipan berikut:
