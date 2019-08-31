@@ -24,6 +24,7 @@
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
 * [Katanya Tiarap lebih bagus dari Google & Cloudflare?](#katanya-tiarap-lebih-bagus-dari-google--cloudflare)
 * [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
+* [Kenapa pakai Tiarap dari Indihome, tetap enggak bisa buka Netflix?](#kenapa-pakai-tiarap-dari-indihome-tetap-enggak-bisa-buka-netflix)
 * [Apakah Tiarap gratis?](#apakah-tiarap-gratis)
 * [Boleh tau password admin Tiarap?](#boleh-tau-password-admin-tiarap)
 * [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
@@ -79,6 +80,11 @@ Ada kelihatan logo halal?
 
 ## Gimana cara penggunaannya?
 Silakan baca [disini](https://github.com/pengelana/blocklist/wiki), katanya kalo rajin membaca bisa.. ah sudahlah!
+
+
+## Kenapa pakai Tiarap dari Indihome, tetap enggak bisa buka Netflix?
+
+Entahlah, tapi kata orang-orang Admin Telkom belum lulus _basic routing_.
 
 ## Apakah Tiarap gratis?
 Tergantung interpretasi Anda terhadap kutipan berikut:
