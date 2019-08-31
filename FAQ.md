@@ -23,8 +23,8 @@
 * [Tiarap nge-_block_ konten pornografi?](#tiarap-nge-block-konten-pornografi)
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
 * [Katanya Tiarap lebih bagus dari Google & Cloudflare?](#katanya-tiarap-lebih-bagus-dari-google--cloudflare)
-* [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
 * [Apakah Tiarap gratis?](#apakah-tiarap-gratis)
+* [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
 * [Boleh tau password admin Tiarap?](#boleh-tau-password-admin-tiarap)
 * [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
 
@@ -77,13 +77,13 @@ Ada kelihatan logo halal?
 
 `Hoax!`
 
-## Gimana cara penggunaannya?
-Silakan baca [disini](https://github.com/pengelana/blocklist/wiki), katanya kalo rajin membaca bisa.. ah sudahlah!
-
 ## Apakah Tiarap gratis?
 Tergantung interpretasi Anda terhadap kutipan berikut:
 
 `You must pay for everything in this world, one way and another. There is nothing free except the grace of God.`
+
+## Gimana cara penggunaannya?
+Silakan baca [disini](https://github.com/pengelana/blocklist/wiki), katanya kalo rajin membaca bisa.. ah sudahlah!
 
 ## Boleh tau password admin Tiarap?
 
