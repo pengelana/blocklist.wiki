@@ -115,9 +115,6 @@ https://docs.pi-hole.net/guides/dns-over-https/
 
 [dnscrypt-proxy config file](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows#overview)
 
-### [Simple DNSCrypt](https://simplednscrypt.org/)
-
-![Imgur](https://i.imgur.com/8z7ikL7.png)
 
 
 
