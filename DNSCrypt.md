@@ -122,7 +122,7 @@ https://github.com/pi-hole/pi-hole/wiki/DNSCrypt
 ## Windows
 
 ### dnscrypt-proxy
-[dnscrypt-proxy installation](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows)
+[dnscrypt-proxy installation](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows#overview)
 
-[dnscrypt-proxy config file](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows#overview)
+[dnscrypt-proxy config file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v2)
 
