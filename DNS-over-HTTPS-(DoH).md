@@ -12,9 +12,10 @@
   * [Morhill DoH Switcher](#morhill-doh-switcher)
 * [Chrome](#chrome)
 * [Firefox](#firefox)
-* [Linux/MacOS](#linuxmacos)
+* [Linux](#linux)
   * [dnscrypt-proxy](#dnscrypt-proxy)
   * [~~Cloudflared~~](#cloudflared)
+* [MacOS](#macos)
 * [OpenWrt](#openwrt)
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
@@ -80,13 +81,13 @@ https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/
 
 ![Imgur](https://i.imgur.com/ZVots9J.jpg)
 
-## Linux/MacOS
+## Linux
+### dnscrypt-proxy
 
-### [dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy)
-
-  [Installing dnscrypt-proxy on macOS](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-macOS) 
+[Installing dnscrypt-proxy on Linux](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
 
 [dnscrypt-proxy config file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v2)
+
 
 ### [~~Cloudflared~~](https://developers.cloudflare.com/1.1.1.1/dns-over-https/cloudflared-proxy/)
 
@@ -94,8 +95,18 @@ https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/
 
 **[dns.google is not compatible with "cloudflared" #113](https://github.com/cloudflare/cloudflared/issues/113)**
 
+## MacOS
+
+### dnscrypt-proxy
+
+  [Installing dnscrypt-proxy on macOS](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-macOS) 
+
+[dnscrypt-proxy config file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v2)
+
 ## OpenWrt
-* [dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-on-OpenWRT) 
+### dnscrypt-proxy
+[Installation on OpenWRT](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-on-OpenWRT) 
+
 [dnscrypt-proxy config file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v2)
 
 
@@ -111,7 +122,7 @@ https://docs.pi-hole.net/guides/dns-over-https/
 ## Windows
 
 ### dnscrypt-proxy
-[dnscrypt-proxy installation](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows#overview)
+[Installing dnscrypt-proxy on Windows](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows#overview)
 
 [dnscrypt-proxy config file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v2)
 
