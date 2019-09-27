@@ -15,6 +15,7 @@
 * [OpenWrt](#openwrt)
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
+  * [dnscrypt-proxy](#dnscrypt-proxy-1)
 * [See also](#see-also)
 
 ## Features
@@ -119,8 +120,6 @@ https://github.com/pi-hole/pi-hole/wiki/DNSCrypt
 ![github](https://camo.githubusercontent.com/c8ca8e0c1b79caddac3b6bc239b9ae1ed473ac2d/68747470733a2f2f69312e77702e636f6d2f70692d686f6c652e6e65742f77702d636f6e74656e742f75706c6f6164732f323031382f30352f5265637572736976655265736f6c7665722e706e673f773d3537372673736c3d31)
 
 ## Windows
-### [Simple DNSCrypt](https://simplednscrypt.org/)
+### [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows)
 
-![Imgur](https://i.imgur.com/qZpajsy.jpg)
-![Imgur](https://i.imgur.com/U83kxJZ.jpg)
-![Imgur](https://i.imgur.com/oIz8NYs.jpg)
+[dnscrypt-proxy config file](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows#overview)
