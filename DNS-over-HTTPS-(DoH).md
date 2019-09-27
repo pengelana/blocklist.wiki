@@ -35,7 +35,7 @@
 ![Imgur](https://i.imgur.com/YcAVmgV.jpg)
 ![Imgur](https://i.imgur.com/ajiX3fb.jpg)
 
-### [Nebulo](https://play.google.com/store/apps/details?id=app.intra&hl=en_SG)
+### [Nebulo](https://play.google.com/store/apps/details?id=com.frostnerd.smokescreen&hl=en_US)
 
 ![image](https://user-images.githubusercontent.com/787301/65695717-a04d6680-e0aa-11e9-977f-cc080609ca48.png)
 
