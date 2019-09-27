@@ -18,6 +18,8 @@
 * [OpenWrt](#openwrt)
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
+  * [dnscrypt-proxy](#dnscrypt-proxy-1)
+  * [Simple DNSCrypt](#simple-dnscrypt)
 * [See also](#see-also)
 
 ## Features
@@ -108,6 +110,11 @@ https://docs.pi-hole.net/guides/dns-over-https/
 ![Pi-hole](https://docs.pi-hole.net/images/DoHConfig.png)
 
 ## Windows
+
+### [dnscrypt-proxy](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows)
+
+[dnscrypt-proxy config file](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows#overview)
+
 ### [Simple DNSCrypt](https://simplednscrypt.org/)
 
 ![Imgur](https://i.imgur.com/8z7ikL7.png)
