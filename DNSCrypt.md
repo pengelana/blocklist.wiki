@@ -11,7 +11,8 @@
 * [iOS (iPhone/iPad)](#ios-iphoneipad) 
    * [DNSCloack](#dnscloak)
    * [Adguard Pro](#adguard-pro)
-* [Linux/MacOS](#linuxmacos)
+* [Linux](#linux)
+* [MacOS](#macos)
 * [OpenWrt](#openwrt)
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
@@ -91,8 +92,16 @@ Add below info:
 
 ![Imgur](https://i.imgur.com/nBviftv.png)
 
-## Linux/MacOS
-### [dnscrypt-proxy](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
+## Linux
+### dnscrypt-proxy
+[Installing dnscrypt-proxy on Linux](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-linux)
+
+[dnscrypt-proxy config file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v2)
+
+## MacOS
+### dnscrypt-proxy
+
+[Installing dnscrypt-proxy on macOS](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-macOS)
 
 [dnscrypt-proxy config file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v2)
 
@@ -122,7 +131,7 @@ https://github.com/pi-hole/pi-hole/wiki/DNSCrypt
 ## Windows
 
 ### dnscrypt-proxy
-[dnscrypt-proxy installation](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows#overview)
+[Installing dnscrypt-proxy on Windows](https://github.com/DNSCrypt/dnscrypt-proxy/wiki/Installation-Windows#overview)
 
 [dnscrypt-proxy config file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v2)
 
