@@ -35,7 +35,7 @@
 
 ### [Intra App](https://play.google.com/store/apps/details?id=app.intra&hl=en_SG)
 
-`URL: https://doh.tiarap.org/dns-query` `(cached via Cloudflare)`
+`URL: https://doh.tiarap.org/dns-query`
 
 `URL: https://doh.tiar.app/dns-query`
 
@@ -45,7 +45,7 @@
 
 ### [Nebulo](https://play.google.com/store/apps/details?id=com.frostnerd.smokescreen&hl=en_US)
 
-`URL: https://doh.tiarap.org/dns-query` `(cached via Cloudflare)`
+`URL: https://doh.tiarap.org/dns-query`
 
 `URL: https://doh.tiar.app/dns-query`
 
