@@ -70,7 +70,7 @@
 
 ## Chrome
 
-### [**_Meh!_**](https://chromium-review.googlesource.com/c/chromium/src/+/1194946/8)
+### [**_Meh!_**](https://groups.google.com/a/chromium.org/forum/#!msg/net-dev/offElT1V6cM/XDLlL_5JBQAJ)
 
 terminal/cmd/cli:
 
