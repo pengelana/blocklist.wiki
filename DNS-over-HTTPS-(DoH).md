@@ -87,13 +87,21 @@ https://wiki.mozilla.org/Trusted_Recursive_Resolver
 
 https://hacks.mozilla.org/2018/05/a-cartoon-intro-to-dns-over-https/
 
-* _Preferences_ - _Network Settings_
-
-![Imgur](https://i.imgur.com/Gq29P20.png)
+_**Firefox 73.0b2**_
 
 * _address bar - **about:config** - search: **network.trr**_
 
-![Imgur](https://i.imgur.com/ZVots9J.jpg)
+- Replace `network.trr.resolvers` with:
+
+`[{ "name": "Cloudflare", "url": "https://mozilla.cloudflare-dns.com/dns-query" },{ "name": "NextDNS", "url": "https://trr.dns.nextdns.io/" }, {"name":"Tiarap", "url": "https://doh.tiarap.org/dns-query"}]`
+
+- Change `network.trr.useGET` to `true`
+
+* _Preferences_ - _Network Settings_
+
+From drop down menu, choose `Tiarap` then click OK.
+
+![Screen Shot 2020-01-09 at 9 10 57 PM](https://user-images.githubusercontent.com/787301/72071077-ee1e6f80-3325-11ea-98a1-c84f3669b707.png)
 
 ## Linux
 ### dnscrypt-proxy
