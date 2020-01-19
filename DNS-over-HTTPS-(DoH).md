@@ -72,7 +72,7 @@
 
 ### [**_Meh!_**](https://groups.google.com/a/chromium.org/forum/#!msg/net-dev/offElT1V6cM/XDLlL_5JBQAJ)
 
-1) type `chrome://flags` at address bar then search for `secure dns`, enable it.
+1) Type in the addres bar `chrome://flags` then search for `secure dns`, enable it.
 
 ![Screen Shot 2020-01-19 at 6 15 52 PM](https://user-images.githubusercontent.com/787301/72679532-098a3700-3aeb-11ea-8d73-a8cd4229d3c1.png)
 
