@@ -76,11 +76,11 @@ terminal/cmd/cli:
 
 doh.tiar.app
 
-`--enable-features="DnsOverHttps<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:Fallback/false/Templates/https%3A%2F%2Fdoh%2Etiar%2Eapp%2Fdns-query"`
+`--enable-features="DnsOverHttps<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:Fallback/false/Templates/https%3A%2F%2Fdoh%2Etiar%2Eapp%2Fdns-query/method/GET"`
 
 doh.tiarap.org
 
-`--enable-features="DnsOverHttps<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:Fallback/false/Templates/https%3A%2F%2Fdoh%2Etiarap%2Eorg%2Fdns-query"`
+`--enable-features="DnsOverHttps<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:Fallback/false/Templates/https%3A%2F%2Fdoh%2Etiarap%2Eorg%2Fdns-query/method/GET"`
 
 ## Firefox 
 https://wiki.mozilla.org/Trusted_Recursive_Resolver
