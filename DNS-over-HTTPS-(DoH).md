@@ -80,11 +80,18 @@
 
 doh.tiar.app
 
-`--enable-features="DnsOverHttps<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:Fallback/false/Templates/https%3A%2F%2Fdoh%2Etiar%2Eapp%2Fdns-query/method/GET"`
+`--enable-features="DnsOverHttps<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:Fallback/false/Templates/https%3A%2F%2Fdoh%2Etiar%2Eapp%2Fdns-query"`
 
 doh.tiarap.org
 
-`--enable-features="DnsOverHttps<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:Fallback/false/Templates/https%3A%2F%2Fdoh%2Etiarap%2Eorg%2Fdns-query/method/GET"`
+`--enable-features="DnsOverHttps<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:Fallback/false/Templates/https%3A%2F%2Fdoh%2Etiarap%2Eorg%2Fdns-query"`
+
+Microsoft Windows can use shortcut:
+
+![index](https://user-images.githubusercontent.com/787301/72731645-0ff1df00-3bcf-11ea-9677-405f162fc5fa.jpg)
+
+
+
 
 ## Firefox 
 https://wiki.mozilla.org/Trusted_Recursive_Resolver
