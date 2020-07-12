@@ -70,27 +70,11 @@
 
 ## Chrome
 
-### [**_Meh!_**](https://groups.google.com/a/chromium.org/forum/#!msg/net-dev/offElT1V6cM/XDLlL_5JBQAJ)
+1) Type in the addres bar `chrome://settings/security` then search for `Advanced security - Use secure DNS`, enable it.
 
-1) Type in the addres bar `chrome://flags` then search for `secure dns`, enable it.
+2) Choose: `With: Customized` from drop down menu. `Enter Custom Provider:`  type `https://doh.tiar.app/dns-query` or `https://doh.tiarap.org/dns-query`.
 
-![Screen Shot 2020-01-19 at 6 15 52 PM](https://user-images.githubusercontent.com/787301/72679532-098a3700-3aeb-11ea-8d73-a8cd4229d3c1.png)
-
-2) terminal/cmd/cli:
-
-doh.tiar.app
-
-`--enable-features="DnsOverHttps<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:Fallback/false/Templates/https%3A%2F%2Fdoh%2Etiar%2Eapp%2Fdns-query"`
-
-doh.tiarap.org
-
-`--enable-features="DnsOverHttps<DoHTrial" --force-fieldtrials="DoHTrial/Group1" --force-fieldtrial-params="DoHTrial.Group1:Fallback/false/Templates/https%3A%2F%2Fdoh%2Etiarap%2Eorg%2Fdns-query"`
-
-Microsoft Windows can use shortcut:
-
-![index](https://user-images.githubusercontent.com/787301/72731645-0ff1df00-3bcf-11ea-9677-405f162fc5fa.jpg)
-
-
+![Screen Shot 2020-07-12 at 12 09 35 PM](https://user-images.githubusercontent.com/787301/87238747-11db8300-c439-11ea-8609-5fbc08da52e4.png)
 
 
 ## Firefox 
