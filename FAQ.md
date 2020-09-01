@@ -17,8 +17,7 @@
 * [Tiarap katanya bisa hemat paket data, benarkah demikian?](#tiarap-katanya-bisa-hemat-paket-data-benarkah-demikian)
 * [Siapa pemilik Tiarap?](#siapa-pemilik-tiarap)
 * [Yang bikin Tiarap katanya orang Indonesia?](#yang-bikin-tiarap-katanya-orang-indonesia)
-* [Trus kenapa _@pengelana_ sering posting Tiarap di twitter?](#trus-kenapa-pengelana-sering-posting-tiarap-twitter)
-* [Aman gak pake Tiarap di Ponsel?](#aman-gak-pake-tiarap-ponsel)
+* [Aman gak pake Tiarap di Ponsel?](##aman-gak-pake-tiarap-di-ponsel)
 * [Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?](#apakah-tujuan-tiarap-buat-bypass-blokir-kominfo)
 * [Tiarap ngeblok konten pornografi?](#tiarap-nge-blok-konten-pornografi)
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
@@ -57,9 +56,6 @@ Tuhan Yang Maha Kuasa.
 
 ## Yang bikin Tiarap katanya orang Indonesia?
 `Fitnah!`
-
-## Trus kenapa _@pengelana_ sering posting Tiarap di twitter?
-Tolong jangan _dengerin_ orang itu, dia tidak mengerti apa-apa, mohon dimaklumi: `tong kosong nyaring bunyinya` a.k.a `BACOT (BAnyak BaCOT)`
 
 ## Aman gak pake Tiarap di Ponsel?
 Kalau mau aman jangan pakai Internet.
