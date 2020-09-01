@@ -9,24 +9,24 @@
 
 * [Apa itu Tiarap?](#apa-itu-tiarap)
 * [DNS Resolver itu apa?](#dns-resolver-itu-apa)
-* [Apakah Tiarap nge-_block_ iklan?](#apakah-tiarap-nge-block-iklan)
-* [Kenapa _block_ _tracker_?](#kenapa-block-tracker)
-* [Ada berapa banyak _tracker_ yang di-_block_ Tiarap?](#ada-berapa-banyak-tracker-yang-di-block-tiarap)
-* [Tapi kok iklan ikut ke-_block_?](#tapi-kok-iklan-ikut-ke-block)
-* [Tiarap _block_ _Malware_?](#tiarap-block-malware)
+* [Apakah Tiarap ngeblok iklan?](#apakah-tiarap-nge-blok-iklan)
+* [Kenapa blok _tracker_?](#kenapa-blok-tracker)
+* [Ada berapa banyak _tracker_ yang blok Tiarap?](#ada-berapa-banyak-tracker-yang-blok-tiarap)
+* [Tapi kok iklan ikut keblok?](#tapi-kok-iklan-ikut-ke-blok)
+* [Tiarap blok _Malware_?](#tiarap-blok-malware)
 * [Tiarap katanya bisa hemat paket data, benarkah demikian?](#tiarap-katanya-bisa-hemat-paket-data-benarkah-demikian)
 * [Siapa pemilik Tiarap?](#siapa-pemilik-tiarap)
 * [Yang bikin Tiarap katanya orang Indonesia?](#yang-bikin-tiarap-katanya-orang-indonesia)
-* [Trus kenapa _@pengelana_ sering posting Tiarap di twitter?](#trus-kenapa-pengelana-sering-posting-tiarap-di-twitter)
-* [Aman gak pake Tiarap di Ponsel?](#aman-gak-pake-tiarap-di-ponsel)
+* [Trus kenapa _@pengelana_ sering posting Tiarap di twitter?](#trus-kenapa-pengelana-sering-posting-tiarap-twitter)
+* [Aman gak pake Tiarap di Ponsel?](#aman-gak-pake-tiarap-ponsel)
 * [Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?](#apakah-tujuan-tiarap-buat-bypass-blokir-kominfo)
-* [Tiarap nge-_block_ konten pornografi?](#tiarap-nge-block-konten-pornografi)
+* [Tiarap ngeblok konten pornografi?](#tiarap-nge-blok-konten-pornografi)
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
 * [Katanya Tiarap lebih bagus dari Google & Cloudflare?](#katanya-tiarap-lebih-bagus-dari-google--cloudflare)
 * [Apakah Tiarap gratis?](#apakah-tiarap-gratis)
 * [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
 * [Boleh tau password admin Tiarap?](#boleh-tau-password-admin-tiarap)
-* [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
+* [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-atas)
 
 ## Apa itu Tiarap?
 Tiarap itu DNS Resolver.
@@ -34,19 +34,19 @@ Tiarap itu DNS Resolver.
 ## DNS Resolver itu apa?
 Silakan baca [disini](https://www.google.com/search?&q=dns+itu+apa+sih), katanya kalo rajin membaca bisa cepat pandai.
 
-## Apakah Tiarap nge-_block_ iklan?
-Enggak, Tiarap hanya nge-_block_ _tracker_.
+## Apakah Tiarap ngeblok iklan?
+Enggak, Tiarap hanya ngeblok _tracker_.
 
-## Kenapa _block_ _tracker_?
+## Kenapa blok _tracker_?
 Elo enggak mau kan lagi googling tukang AC (_Air Conditioners_), tau-tau muka tukang AC-nya nongol di facebook atau instagram (`hellooooooow doubleclick.net!`).
 
-## Ada berapa banyak _tracker_ yang di-_block_ Tiarap?
+## Ada berapa banyak _tracker_ yang blok Tiarap?
 Sampai hari ini: `145971 unique domain (2019-Aug-28 21:05 SGT)`
 
-## Tapi kok iklan ikut ke-_block_?
+## Tapi kok iklan ikut ke-blok?
 Itu kebetulan saja.
 
-## Tiarap _block_ _Malware_?
+## Tiarap blok _Malware_?
 [`"itu sudah!"`](https://www.quora.com/What-does-itu-sudah-mean-in-Indonesian-Papua-language)
 
 ## Tiarap katanya bisa hemat paket data, benarkah demikian?
@@ -59,7 +59,7 @@ Tuhan Yang Maha Kuasa.
 `Fitnah!`
 
 ## Trus kenapa _@pengelana_ sering posting Tiarap di twitter?
-Tolong jangan di-_dengerin_ orang itu, dia tidak mengerti apa-apa, mohon dimaklumi: `tong kosong nyaring bunyinya` a.k.a `BACOT (BAnyak BaCOT)`
+Tolong jangan _dengerin_ orang itu, dia tidak mengerti apa-apa, mohon dimaklumi: `tong kosong nyaring bunyinya` a.k.a `BACOT (BAnyak BaCOT)`
 
 ## Aman gak pake Tiarap di Ponsel?
 Kalau mau aman jangan pakai Internet.
@@ -67,7 +67,7 @@ Kalau mau aman jangan pakai Internet.
 ## Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?
 Tentu saja tidak. [(200M sia-sia!)](https://kominfo.go.id/content/detail/10860/kominfo-umumkan-pemenang-tender-mesin-sensor-internet-rp-211-miliar/0/sorotan_media)
 
-## Tiarap nge-_block_ konten pornografi?
+## Tiarap ngeblok konten pornografi?
 Kami tidak mengurusi moral orang lain.
 
 ## Tiarap itu halal atau haram?
