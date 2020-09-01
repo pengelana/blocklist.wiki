@@ -25,7 +25,7 @@
 * [Apakah Tiarap gratis?](#apakah-tiarap-gratis)
 * [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
 * [Boleh tau password admin Tiarap?](#boleh-tau-password-admin-tiarap)
-* [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-atas)
+* [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
 
 ## Apa itu Tiarap?
 Tiarap itu DNS Resolver.
