@@ -9,7 +9,7 @@
 
 * [Apa itu Tiarap?](#apa-itu-tiarap)
 * [DNS Resolver itu apa?](#dns-resolver-itu-apa)
-* [Apakah Tiarap ngeblok iklan?](#apakah-tiarap-nge-blok-iklan)
+* [Apakah Tiarap ngeblok iklan?](#apakah-tiarap-ngeblok-iklan)
 * [Kenapa blok _tracker_?](#kenapa-blok-tracker)
 * [Ada berapa banyak _tracker_ yang blok Tiarap?](#ada-berapa-banyak-tracker-yang-blok-tiarap)
 * [Tapi kok iklan ikut keblok?](#tapi-kok-iklan-ikut-ke-blok)
@@ -19,7 +19,7 @@
 * [Yang bikin Tiarap katanya orang Indonesia?](#yang-bikin-tiarap-katanya-orang-indonesia)
 * [Aman gak pake Tiarap di Ponsel?](##aman-gak-pake-tiarap-di-ponsel)
 * [Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?](#apakah-tujuan-tiarap-buat-bypass-blokir-kominfo)
-* [Tiarap ngeblok konten pornografi?](#tiarap-nge-blok-konten-pornografi)
+* [Tiarap ngeblok konten pornografi?](#tiarap-ngeblok-konten-pornografi)
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
 * [Katanya Tiarap lebih bagus dari Google & Cloudflare?](#katanya-tiarap-lebih-bagus-dari-google--cloudflare)
 * [Apakah Tiarap gratis?](#apakah-tiarap-gratis)
