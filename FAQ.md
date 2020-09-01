@@ -17,7 +17,7 @@
 * [Tiarap katanya bisa hemat paket data, benarkah demikian?](#tiarap-katanya-bisa-hemat-paket-data-benarkah-demikian)
 * [Siapa pemilik Tiarap?](#siapa-pemilik-tiarap)
 * [Yang bikin Tiarap katanya orang Indonesia?](#yang-bikin-tiarap-katanya-orang-indonesia)
-* [Aman gak pake Tiarap di Ponsel?](##aman-gak-pake-tiarap-di-ponsel)
+* [Aman gak pake Tiarap di Ponsel?](#aman-gak-pake-tiarap-di-ponsel)
 * [Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?](#apakah-tujuan-tiarap-buat-bypass-blokir-kominfo)
 * [Tiarap ngeblok konten pornografi?](#tiarap-ngeblok-konten-pornografi)
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
@@ -40,7 +40,7 @@ Enggak, Tiarap hanya ngeblok _tracker_.
 Elo enggak mau kan lagi googling tukang AC (_Air Conditioners_), tau-tau muka tukang AC-nya nongol di facebook atau instagram (`hellooooooow doubleclick.net!`).
 
 ## Ada berapa banyak _tracker_ yang blok Tiarap?
-Sampai hari ini: `145971 unique domain (2019-Aug-28 21:05 SGT)`
+Sampai hari ini: `262 ribu` domain unik (2020-Sep-01 21:05 SGT)`
 
 ## Tapi kok iklan ikut ke-blok?
 Itu kebetulan saja.
