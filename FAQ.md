@@ -30,7 +30,7 @@
 Tiarap itu DNS Resolver.
 
 ## DNS Resolver itu apa?
-Silakan baca [disini](https://www.google.com/search?&q=dns+itu+apa+sih), katanya kalo rajin membaca bisa cepat pandai.
+Silakan baca di laman [berikut](https://www.google.com/search?&q=dns+itu+apa+sih), katanya kalo rajin membaca bisa cepat pandai.
 
 ## Apakah Tiarap ngeblok iklan?
 Enggak, Tiarap hanya ngeblok _tracker_.
