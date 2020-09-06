@@ -12,7 +12,7 @@
 * [Apakah Tiarap ngeblok iklan?](#apakah-tiarap-ngeblok-iklan)
 * [Kenapa blok _tracker_?](#kenapa-blok-tracker)
 * [Ada berapa banyak _tracker_ yang blok Tiarap?](#ada-berapa-banyak-tracker-yang-blok-tiarap)
-* [Tapi kok iklan ikut keblok?](#tapi-kok-iklan-ikut-ke-blok)
+* [Tapi kok iklan ikut keblok?](#tapi-kok-iklan-ikut-keblok)
 * [Tiarap blok _Malware_?](#tiarap-blok-malware)
 * [Tiarap katanya bisa hemat paket data, benarkah demikian?](#tiarap-katanya-bisa-hemat-paket-data-benarkah-demikian)
 * [Siapa pemilik Tiarap?](#siapa-pemilik-tiarap)
@@ -42,7 +42,7 @@ Elo enggak mau kan lagi googling tukang AC (_Air Conditioners_), tau-tau muka tu
 ## Ada berapa banyak _tracker_ yang blok Tiarap?
 Sampai hari ini: `262 ribu` domain unik. - `(2020-Sep-01 12:18 SGT)`
 
-## Tapi kok iklan ikut ke-blok?
+## Tapi kok iklan ikut keblok?
 Itu kebetulan saja.
 
 ## Tiarap blok _Malware_?
