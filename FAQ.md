@@ -16,7 +16,6 @@
 * [Tiarap blok _Malware_?](#tiarap-blok-malware)
 * [Tiarap katanya bisa hemat paket data, benarkah demikian?](#tiarap-katanya-bisa-hemat-paket-data-benarkah-demikian)
 * [Siapa pemilik Tiarap?](#siapa-pemilik-tiarap)
-* [Yang bikin Tiarap katanya orang Indonesia?](#yang-bikin-tiarap-katanya-orang-indonesia)
 * [Aman gak pake Tiarap di Ponsel?](#aman-gak-pake-tiarap-di-ponsel)
 * [Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?](#apakah-tujuan-tiarap-buat-bypass-blokir-kominfo)
 * [Tiarap ngeblok konten pornografi?](#tiarap-ngeblok-konten-pornografi)
@@ -53,9 +52,6 @@ Paket data udah murah banget, masih perlu dihemat lagi? Hamburkan!
 
 ## Siapa pemilik Tiarap?
 Tuhan Yang Maha Kuasa.
-
-## Yang bikin Tiarap katanya orang Indonesia?
-`Fitnah!`
 
 ## Aman gak pake Tiarap di Ponsel?
 Kalau mau aman jangan pakai Internet.
