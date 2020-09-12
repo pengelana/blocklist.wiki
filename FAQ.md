@@ -11,7 +11,7 @@
 * [DNS Resolver itu apa?](#dns-resolver-itu-apa)
 * [Apakah Tiarap ngeblok iklan?](#apakah-tiarap-ngeblok-iklan)
 * [Kenapa blok _tracker_?](#kenapa-blok-tracker)
-* [Ada berapa banyak _tracker_ yang blok Tiarap?](#ada-berapa-banyak-tracker-yang-blok-tiarap)
+* [Ada berapa banyak _tracker_ yang diblok Tiarap?](#ada-berapa-banyak-tracker-yang-diblok-tiarap)
 * [Tapi kok iklan ikut keblok?](#tapi-kok-iklan-ikut-keblok)
 * [Tiarap blok _Malware_?](#tiarap-blok-malware)
 * [Tiarap katanya bisa hemat paket data, benarkah demikian?](#tiarap-katanya-bisa-hemat-paket-data-benarkah-demikian)
@@ -38,7 +38,7 @@ Enggak, Tiarap hanya ngeblok _tracker_.
 ## Kenapa blok _tracker_?
 Elo enggak mau kan lagi googling tukang AC (_Air Conditioners_), tau-tau muka tukang AC-nya nongol di facebook atau instagram (`hellooooooow doubleclick.net!`).
 
-## Ada berapa banyak _tracker_ yang blok Tiarap?
+## Ada berapa banyak _tracker_ yang diblok Tiarap?
 Sampai hari ini: `262 ribu` domain unik. - `(2020-Sep-01 12:18 SGT)`
 
 ## Tapi kok iklan ikut keblok?
