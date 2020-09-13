@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://www.explainxkcd.com/wiki/index.php/624:_Branding"><img src="https://imgs.xkcd.com/comics/branding.png"></a>
+<a href="https://www.commitstrip.com/en/2016/03/23/the-latest-innovation-from-the-media/"><img src="https://www.commitstrip.com/wp-content/uploads/2016/03/Strip-La-contre-attaque-Adblock-650-finalenglish.jpg"></a>
 </p>
 
 ***
