@@ -23,6 +23,7 @@
 * [Katanya Tiarap lebih bagus dari Google & Cloudflare?](#katanya-tiarap-lebih-bagus-dari-google--cloudflare)
 * [Apakah Tiarap gratis?](#apakah-tiarap-gratis)
 * [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
+* [Kenapa Ponsel/Komputer Saya tidak bisa terkoneksi ke Tiarap?](#kenapa-ponselkomputer-saya-tidak-bisa-terkoneksi-ke-tiarap)
 * [Boleh tau password admin Tiarap?](#boleh-tau-password-admin-tiarap)
 * [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
 
@@ -76,6 +77,10 @@ Tergantung interpretasi Anda terhadap kutipan berikut:
 
 ## Gimana cara penggunaannya?
 Silakan baca di laman [berikut](https://github.com/pengelana/blocklist/wiki), katanya kalo rajin membaca bisa.. ah sudahlah!
+
+## Kenapa Ponsel/Komputer Saya tidak bisa terkoneksi ke Tiarap?
+
+Tiarap hanya bisa digunakan oleh orang-orang yang niatnya baik.
 
 ## Boleh tau password admin Tiarap?
 
