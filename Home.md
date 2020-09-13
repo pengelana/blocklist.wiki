@@ -8,7 +8,7 @@ No Logging - No EDNS Client Subnet - DNSSEC Validation - Free!
 ***
 
 <p align="center">
-<a href="https://xkcd.com/624/"><img src="https://imgs.xkcd.com/comics/branding.png"></a>
+<a href="https://xkcd.com/870/"><img src="https://imgs.xkcd.com/comics/mathematically_annoying.png"></a>
 </p>
 
 ***
