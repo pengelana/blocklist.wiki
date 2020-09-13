@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://www.explainxkcd.com/wiki/index.php/624:_Branding" target="_blank"><img src="https://imgs.xkcd.com/comics/branding.png"></a>
+<a href="https://www.explainxkcd.com/wiki/index.php/624:_Branding"><img src="https://imgs.xkcd.com/comics/branding.png"></a>
 </p>
 
 ***
