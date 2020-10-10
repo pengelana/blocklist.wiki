@@ -11,6 +11,7 @@
   * [Intra](#intra-app)
   * [Nebulo](#nebulo)
 * [iOS (iPhone/iPad)](#ios-iphoneipad)
+  * [iOS 14/iPadOS 14](#ios-iphoneipad)
   * [DNSCloack](#dnscloack)
   * [Morhill DoH Switcher](#morhill-doh-switcher)
 * [Chrome](#chrome)
@@ -58,6 +59,20 @@
 ![image](https://user-images.githubusercontent.com/787301/65695842-d8ed4000-e0aa-11e9-9d66-521522c4ac32.png)
 
 ## iOS (iPhone/iPad)
+
+### [iOS 14/iPadOS 14](https://github.com/pengelana/blocklist/tree/master/iOS)
+
+* Download DNS-over-HTTPS Profile from [Github](https://github.com/pengelana/blocklist/blob/master/iOS/doh.tiar.app-signed.mobileconfig)
+
+![1](https://user-images.githubusercontent.com/787301/95647892-c69f4200-0b05-11eb-8075-5a427ece3e2e.png)
+
+* Go to `Settings` - `General` - `Profile` - `Tiarap DNS over HTTPS` then tap `Install`
+
+![2](https://user-images.githubusercontent.com/787301/95647964-51803c80-0b06-11eb-9769-32f4c035cdc6.png)
+
+* `Setting` - `VPN & Network` - `DNS`
+
+![3](https://user-images.githubusercontent.com/787301/95648121-75904d80-0b07-11eb-890a-38b34bd108b1.png)
 
 ### [DNSCloack](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
 
