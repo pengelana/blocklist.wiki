@@ -37,6 +37,8 @@
 
 ![adguard_home](https://user-images.githubusercontent.com/787301/97778357-a36e2c80-1bb1-11eb-9701-8079900a8fe9.png)
 
+https://adguard.com/en/blog/in-depth-review-adguard-home.html#dns
+
 ## Juniper SRX
 
 ~~~
@@ -88,6 +90,7 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
 ![pi-hole](https://user-images.githubusercontent.com/787301/97778419-03fd6980-1bb2-11eb-8bc0-172b3f0a1887.png)
 
+https://docs.pi-hole.net/guides/unbound/
 
 ## Ubnt EdgeOS
 
