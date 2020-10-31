@@ -26,7 +26,7 @@
 
 ## Mikrotik
 
-In /ip firewall nat
+In `/ip firewall nat`
 
 `add chain=dstnat action=dst-nat to-addresses=174.138.21.128 to-ports=5003 protocol=tcp dst-port=53`
 
