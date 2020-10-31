@@ -28,15 +28,9 @@
 
 In /ip firewall nat
 
-~~~
-add chain=dstnat action=dst-nat to-addresses=174.138.21.128 to-ports=5003 protocol=tcp dst-port=53
+`add chain=dstnat action=dst-nat to-addresses=174.138.21.128 to-ports=5003 protocol=tcp dst-port=53`
 
-~~~
-
-~~~
-add chain=dstnat action=dst-nat to-addresses=174.138.21.128 to-ports=5003 protocol=tcp dst-port=53
-
-~~~
+`add chain=dstnat action=dst-nat to-addresses=174.138.21.128 to-ports=5003 protocol=tcp dst-port=53`
 
 https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
