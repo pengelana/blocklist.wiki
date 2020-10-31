@@ -40,8 +40,11 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 ## Openwrt
 
 `uci -q delete dhcp.@dnsmasq[0].server`
+
 `uci add_list dhcp.@dnsmasq[0].server="174.138.21.128#5003"`
+
 `uci set dhcp.@dnsmasq[0].noresolv="1"`
+
 `uci commit dhcp`
 
 `/etc/init.d/dnsmasq restart`
