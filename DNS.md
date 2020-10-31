@@ -10,9 +10,13 @@
 
 * [Features](#features)
 
+* [Adguard Home](#adguard-home)
+
 * [Mikrotik](#mikrotik)
 
 * [OpenWrt](#openwrt)
+
+* [Pi-hole](#pi-hole)
 
 * [Ubnt EdgeOS](#ubnt-edgeos)
 
@@ -26,6 +30,10 @@
 * No logs
 
 * Free
+
+## Adguard Home
+
+![adguard_home](https://user-images.githubusercontent.com/787301/97778357-a36e2c80-1bb1-11eb-9701-8079900a8fe9.png)
 
 ## Mikrotik
 
@@ -48,6 +56,11 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 `uci commit dhcp`
 
 `/etc/init.d/dnsmasq restart`
+
+## Pi-hole
+
+![pi-hole](https://user-images.githubusercontent.com/787301/97778419-03fd6980-1bb2-11eb-8bc0-172b3f0a1887.png)
+
 
 ## Ubnt EdgeOS
 
