@@ -57,5 +57,10 @@ tell dhcp-client not to add the ISP DNS server to /etc/resolv.conf
 
 `set interfaces ethernet eth0 dhcp-options name-server no-update`
 
+commit & save configuration
+
+`commit; save`
+
 https://help.ui.com/hc/en-us/articles/115010913367-EdgeRouter-DNS-Forwarding-Setup-and-Options
+
 
