@@ -15,7 +15,7 @@ No Logging - No EDNS Client Subnet - DNSSEC Validation - Free!
 
 ## Howto:
 
-### [DNS](https://github.com/pengelana/blocklist/wiki/DNS-over-HTTPS-(DoH))
+### [DNS](https://github.com/pengelana/blocklist/wiki/DNS)
 
 ### [DNS over HTTPS](https://github.com/pengelana/blocklist/wiki/DNS-over-HTTPS-(DoH))
 
