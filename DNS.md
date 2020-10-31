@@ -12,6 +12,7 @@
 
 * [Mikrotik](#mikrotik)
 
+* [Ubnt EdgeOS](#ubnt-edgeos)
 
 
 ## Features
@@ -34,3 +35,25 @@ In `/ip firewall nat`
 
 https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
+## Ubnt EdgeOS
+
+`eth0 = WAN interface`
+`eth1 = LAN interface`
+
+Enter configuration mode
+
+`configure`
+
+Set DNS IP and Port
+
+`set service dns forwarding options 'server=174.138.21.128#5353'`
+
+Listen on LAN interface
+
+`set service dns forwarding listen-on eth0`
+
+dhcp-client not add the ISP DNS server to /etc/resolv.conf
+
+`set interfaces ethernet eth0 dhcp-options name-server no-update`
+
+https://help.ui.com/hc/en-us/articles/115010913367-EdgeRouter-DNS-Forwarding-Setup-and-Options
