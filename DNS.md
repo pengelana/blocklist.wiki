@@ -12,6 +12,8 @@
 
 * [Adguard Home](#adguard-home)
 
+* [Juniper SRX](#juniper-srx)
+
 * [Mikrotik](#mikrotik)
 
 * [OpenWrt](#openwrt)
@@ -34,6 +36,31 @@
 ## Adguard Home
 
 ![adguard_home](https://user-images.githubusercontent.com/787301/97778357-a36e2c80-1bb1-11eb-9701-8079900a8fe9.png)
+
+## Juniper SRX
+
+~~~
+[edit security nat]
+
+destination {
+    pool DNS-Tiarap {
+        address 174.138.21.128/32 port 5003;
+    }
+    rule-set Redirect-DNS {
+        from interface ge-0/0/1.0;
+        rule DNS-All {
+            match {
+                destination-address 0.0.0.0/0;
+                destination-port 53;
+            }
+            then {
+                destination-nat pool DNS-Tiarap;
+            }
+        }
+    }
+}
+
+~~~
 
 ## Mikrotik
 
