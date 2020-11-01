@@ -14,6 +14,8 @@
 
   * [Acrylic DNS Proxy](#acrylic-dns-proxy)
 
+  * [Adguard dnsproxy](#adguard-dnsproxy)
+
   * [Adguard Home](#adguard-home)
 
   * [Juniper SRX](#juniper-srx)
@@ -51,6 +53,12 @@ PrimaryServerPort=5003
 ~~~
 
 https://mayakron.altervista.org/support/acrylic/Configuration.htm
+
+## Adguard dnsproxy
+
+`./dnsproxy -u 174.138.21.128:5003 -v -o log.txt`
+
+https://github.com/AdguardTeam/dnsproxy
 
 ## Adguard Home
 
