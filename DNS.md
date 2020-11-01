@@ -47,6 +47,13 @@
 
 ## Acrylic DNS Proxy
 
+- [ ] Linux
+- [ ] MacOS
+- [x] Windows
+- [ ] Others
+
+### Howto:
+
 ~~~
 PrimaryServerAddress=174.138.21.128
 PrimaryServerPort=5003
@@ -61,17 +68,33 @@ https://mayakron.altervista.org/support/acrylic/Configuration.htm
 - [x] Windows
 - [x] Others
 
+### Howto:
+
 `./dnsproxy -u 174.138.21.128:5003 -v -o log.txt`
 
 https://github.com/AdguardTeam/dnsproxy
 
 ## Adguard Home
 
+- [x] Linux
+- [x] MacOS
+- [x] Windows
+- [x] Others
+
+### Howto:
+
 ![adguard_home](https://user-images.githubusercontent.com/787301/97778357-a36e2c80-1bb1-11eb-9701-8079900a8fe9.png)
 
 https://adguard.com/en/blog/in-depth-review-adguard-home.html#dns
 
 ## Juniper SRX
+
+- [ ] Linux
+- [ ] MacOS
+- [ ] Windows
+- [x] Others
+
+### Howto:
 
 ~~~
 [edit security nat]
@@ -98,6 +121,13 @@ destination {
 
 ## Mikrotik
 
+- [x] Linux
+- [ ] MacOS
+- [ ] Windows
+- [ ] Others
+
+### Howto:
+
 In `/ip firewall nat`
 
 `add chain=dstnat action=dst-nat to-addresses=174.138.21.128 to-ports=5003 protocol=tcp dst-port=53`
@@ -107,6 +137,13 @@ In `/ip firewall nat`
 https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
 ## Openwrt
+
+- [x] Linux
+- [ ] MacOS
+- [ ] Windows
+- [ ] Others
+
+### Howto:
 
 `uci -q delete dhcp.@dnsmasq[0].server`
 
@@ -120,11 +157,25 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
 ## Pi-hole
 
+- [x] Linux
+- [x] MacOS
+- [x] Windows
+- [x] Others
+
+### Howto:
+
 ![pi-hole](https://user-images.githubusercontent.com/787301/97798102-f69db900-1c5d-11eb-84c6-9b14ba7d3842.png)
 
 https://docs.pi-hole.net/guides/unbound/
 
 ## Ubnt EdgeOS
+
+- [ ] Linux
+- [ ] MacOS
+- [ ] Windows
+- [x] Others
+
+### Howto:
 
 `eth0 = WAN interface`
 
@@ -154,6 +205,13 @@ https://help.ui.com/hc/en-us/articles/115010913367-EdgeRouter-DNS-Forwarding-Set
 
 ## Unbound
 
+- [x] Linux
+- [x] MacOS
+- [x] Windows
+- [x ] Others
+
+### Howto:
+
 ~~~
 forward-zone:
         name: "."
@@ -163,6 +221,13 @@ forward-zone:
 https://wiki.alpinelinux.org/wiki/Setting_up_unbound_DNS_server
 
 ## YogaDNS
+
+- [ ] Linux
+- [ ] MacOS
+- [x] Windows
+- [ ] Others
+
+### Howto:
 
 ![yoga_dns](https://user-images.githubusercontent.com/787301/97798694-564a9300-1c63-11eb-8425-6940bde06e0e.png)
 
