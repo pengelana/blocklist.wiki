@@ -10,17 +10,23 @@
 
 * [Features](#features)
 
-* [Adguard Home](#adguard-home)
+* [Configuration](#configuration)
 
-* [Juniper SRX](#juniper-srx)
+  * [Acrylic DNS Proxy](#acrylic_dns_proxy)
 
-* [Mikrotik](#mikrotik)
+  * [Adguard Home](#adguard-home)
 
-* [OpenWrt](#openwrt)
+  * [Juniper SRX](#juniper-srx)
 
-* [Pi-hole](#pi-hole)
+  * [Mikrotik](#mikrotik)
 
-* [Ubnt EdgeOS](#ubnt-edgeos)
+  * [OpenWrt](#openwrt)
+
+  * [Pi-hole](#pi-hole)
+
+  * [Ubnt EdgeOS](#ubnt-edgeos)
+
+  * [Unbound](#unbound)
 
 
 ## Features
@@ -32,6 +38,15 @@
 * No logs
 
 * Free
+
+## Acrylic DNS Proxy
+
+~~~
+PrimaryServerAddress=174.138.21.128
+PrimaryServerPort=5003
+~~~
+
+https://mayakron.altervista.org/support/acrylic/Configuration.htm
 
 ## Adguard Home
 
@@ -120,4 +135,13 @@ commit & save configuration
 
 https://help.ui.com/hc/en-us/articles/115010913367-EdgeRouter-DNS-Forwarding-Setup-and-Options
 
+## Unbound
+
+~~~
+forward-zone:
+        name: "."
+        forward-addr: 174.138.21.128@5003
+~~~
+
+https://wiki.alpinelinux.org/wiki/Setting_up_unbound_DNS_server
 
