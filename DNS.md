@@ -88,7 +88,7 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
 ## Pi-hole
 
-![pi-hole](https://user-images.githubusercontent.com/787301/97778419-03fd6980-1bb2-11eb-8bc0-172b3f0a1887.png)
+![pi-hole](https://user-images.githubusercontent.com/787301/97798102-f69db900-1c5d-11eb-84c6-9b14ba7d3842.png)
 
 https://docs.pi-hole.net/guides/unbound/
 
