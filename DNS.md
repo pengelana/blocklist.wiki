@@ -18,6 +18,8 @@
 
   * [Adguard Home](#adguard-home)
 
+  * [Dnsmasq](#dnsmasq)
+
   * [Juniper SRX](#juniper-srx)
 
   * [Mikrotik](#mikrotik)
@@ -86,6 +88,35 @@ https://github.com/AdguardTeam/dnsproxy
 ![adguard_home](https://user-images.githubusercontent.com/787301/97778357-a36e2c80-1bb1-11eb-9701-8079900a8fe9.png)
 
 https://adguard.com/en/blog/in-depth-review-adguard-home.html#dns
+
+## Dnsmasq
+
+- [x] Linux
+- [x] MacOS
+- [ ] Windows
+- [x] Others
+
+### Howto:
+
+Edit `/etc/dnsmasq.conf`
+
+~~~
+no-resolv
+server=174.138.21.128#5003
+cache-size=1000
+
+~~~
+
+Edit `/etc/resolv.conf`
+
+~~~
+nameserver ::1
+nameserver 127.0.0.1
+options trust-ad
+
+~~~
+
+http://www.thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html
 
 ## Juniper SRX
 
