@@ -12,7 +12,7 @@
 
 * [Configuration](#configuration)
 
-  * [Acrylic DNS Proxy](#acrylic_dns_proxy)
+  * [Acrylic DNS Proxy](#acrylic-dns-proxy)
 
   * [Adguard Home](#adguard-home)
 
@@ -27,6 +27,8 @@
   * [Ubnt EdgeOS](#ubnt-edgeos)
 
   * [Unbound](#unbound)
+
+  * [YogaDNS](#yogadns)
 
 
 # Features
@@ -146,4 +148,10 @@ forward-zone:
 ~~~
 
 https://wiki.alpinelinux.org/wiki/Setting_up_unbound_DNS_server
+
+## YogaDNS
+
+![yoga_dns](https://user-images.githubusercontent.com/787301/97798694-564a9300-1c63-11eb-8425-6940bde06e0e.png)
+
+https://www.yogadns.com/docs/#servers
 
