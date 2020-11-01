@@ -56,6 +56,8 @@ https://mayakron.altervista.org/support/acrylic/Configuration.htm
 
 ## Adguard dnsproxy
 
+[x] Linux [x] MacOS [x] Windows [x] Others
+
 `./dnsproxy -u 174.138.21.128:5003 -v -o log.txt`
 
 https://github.com/AdguardTeam/dnsproxy
