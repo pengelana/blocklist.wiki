@@ -13,25 +13,17 @@
 * [Configuration](#configuration)
 
   * [Acrylic DNS Proxy](#acrylic-dns-proxy)
-
   * [Adguard dnsproxy](#adguard-dnsproxy)
-
   * [Adguard Home](#adguard-home)
-
   * [Dnsmasq](#dnsmasq)
-
   * [Juniper SRX](#juniper-srx)
-
   * [Mikrotik](#mikrotik)
-
   * [OpenWrt](#openwrt)
-
   * [Pi-hole](#pi-hole)
-
   * [Ubnt EdgeOS](#ubnt-edgeos)
-
   * [Unbound](#unbound)
-
+  * [Unbound](#unbound)
+  * [systemd-resolved](#systemd-resolved)
   * [YogaDNS](#yogadns)
 
 
@@ -248,6 +240,24 @@ forward-zone:
 ~~~
 
 https://wiki.alpinelinux.org/wiki/Setting_up_unbound_DNS_server
+
+### systemd-resolved
+
+- [x] Linux
+- [ ] MacOS
+- [ ] Windows
+- [ ] Others
+
+### Howto:
+
+edit `/etc/systemd/resolved.conf`, change `DNS=` as below:
+
+~~~
+[Resolve]
+DNS=174.138.21.128:5003
+~~~
+
+https://www.freedesktop.org/software/systemd/man/resolved.conf.html
 
 ## YogaDNS
 
