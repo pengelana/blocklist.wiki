@@ -27,10 +27,12 @@
 * [See also](#see-also)
 
 ## Features
-* Filter: Ad, Ad-tracking and Malware (Adblock)
-* DNSSEC Validation
-* No logs
-* Free
+
+- [x] Filter: Ad, Ad-tracking and Malware (AdBlock)
+- [x] DNSSEC Validation
+- [x] No EDNS Client Subnet (ECS)
+- [x] No logs
+- [x] Free
 
 ## Android
 

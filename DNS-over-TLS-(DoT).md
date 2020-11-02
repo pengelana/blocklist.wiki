@@ -18,12 +18,15 @@
 
 
 ## Features
-* Filter: Ad, Ad-tracking and Malware (Adblock)
-* DNSSEC Validation
-* No logs
-* Free
+
+- [x] Filter: Ad, Ad-tracking and Malware (AdBlock)
+- [x] DNSSEC Validation
+- [x] No EDNS Client Subnet (ECS)
+- [x] No logs
+- [x] Free
 
 ## Android
+
 ### [Android 9 (Pie)](https://www.android.com/versions/pie-9-0/)
 
 ![Imgur](https://i.imgur.com/jINJepw.jpg)
