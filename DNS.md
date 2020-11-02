@@ -239,7 +239,7 @@ https://help.ui.com/hc/en-us/articles/115010913367-EdgeRouter-DNS-Forwarding-Set
 - [x] Linux
 - [x] MacOS
 - [x] Windows
-- [x ] Others
+- [x] Others
 
 ### Howto:
 
