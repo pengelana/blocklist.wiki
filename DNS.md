@@ -184,13 +184,14 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 - [ ] Windows
 - [x] Others
 
+### Howto
+
 Menu > Service > DNS Resolver
 
  General DNS Resolver Options
  - Enable `DNS Resolver`
  - Enable `Forwarding Mode`
  - Save
-
 
 Menu > System > General Setup
 
@@ -211,10 +212,6 @@ Menu > Firewall > NAT > Port Forward
  <img src="https://user-images.githubusercontent.com/787301/97931443-91a2aa00-1da8-11eb-9d38-b4db404a5d4f.png" height="825" width="1024">
 
  <img src="https://user-images.githubusercontent.com/787301/97931665-12fa3c80-1da9-11eb-8f4b-79577660c693.png" height="228" width="1024">
-
-
-
-
 
 ## Pi-hole
 
