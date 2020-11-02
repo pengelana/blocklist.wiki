@@ -241,7 +241,7 @@ forward-zone:
 
 https://wiki.alpinelinux.org/wiki/Setting_up_unbound_DNS_server
 
-### systemd-resolved
+## systemd-resolved
 
 - [x] Linux
 - [ ] MacOS
