@@ -177,7 +177,7 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
 `/etc/init.d/dnsmasq restart`
 
-### pfSense
+## pfSense
 
 TBA
 
