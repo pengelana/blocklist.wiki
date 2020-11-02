@@ -19,6 +19,7 @@
   * [Juniper SRX](#juniper-srx)
   * [Mikrotik](#mikrotik)
   * [OpenWrt](#openwrt)
+  * [pfSense](#pfsense)
   * [Pi-hole](#pi-hole)
   * [Ubnt EdgeOS](#ubnt-edgeos)
   * [Unbound](#unbound)
@@ -175,6 +176,10 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 `uci commit dhcp`
 
 `/etc/init.d/dnsmasq restart`
+
+### pfSense
+
+TBA
 
 ## Pi-hole
 
