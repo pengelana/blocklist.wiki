@@ -179,6 +179,11 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
 ## pfSense
 
+- [ ] Linux
+- [ ] MacOS
+- [ ] Windows
+- [x] Others
+
 Menu > Service > DNS Resolver
 
  General DNS Resolver Options
