@@ -257,6 +257,14 @@ edit `/etc/systemd/resolved.conf`, change `DNS=` as below:
 DNS=174.138.21.128:5003
 ~~~
 
+Restart systemd-resolved:
+
+`systemctl restart systemd-resolve`
+
+Check status:
+
+`resolvectl status`
+
 https://www.freedesktop.org/software/systemd/man/resolved.conf.html
 
 ## YogaDNS
