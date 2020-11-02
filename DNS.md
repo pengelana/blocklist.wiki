@@ -260,7 +260,7 @@ https://wiki.alpinelinux.org/wiki/Setting_up_unbound_DNS_server
 
 ### Howto:
 
-![yoga_dns](https://user-images.githubusercontent.com/787301/97798694-564a9300-1c63-11eb-8425-6940bde06e0e.png)
+![yogadns](https://user-images.githubusercontent.com/787301/97865114-a77e8380-1d44-11eb-9fde-b704d47dbe40.png)
 
 https://www.yogadns.com/docs/#servers
 
