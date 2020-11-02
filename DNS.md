@@ -180,6 +180,7 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 ## pfSense
 
 Menu > Service > DNS Resolver
+
  General DNS Resolver Options
  - Enable `DNS Resolver`
  - Enable `Forwarding Mode`
@@ -187,6 +188,7 @@ Menu > Service > DNS Resolver
 
 
 Menu > System > General Setup
+
  DNS Server Settings
  - DNS Server `174.138.21.128`
  - Save
