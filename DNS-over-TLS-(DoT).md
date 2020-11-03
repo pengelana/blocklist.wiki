@@ -1,3 +1,7 @@
+<p align="center">
+<a href="https://xkcd.com/870/"><img src="https://user-images.githubusercontent.com/787301/97933513-f6acce80-1dad-11eb-81a5-4a58e5f5802b.png"></a>
+</p>
+
 # Name
 * `dot.tiar.app`
 
