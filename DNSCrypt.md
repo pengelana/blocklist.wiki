@@ -1,3 +1,7 @@
+<p align="center">
+<a href="https://xkcd.com/538/"><img src="https://user-images.githubusercontent.com/787301/97934061-843cee00-1daf-11eb-9087-8d5e37ec345a.png"></a>
+</p>
+
 # Name
 `2.dnscrypt-cert.dns.tiar.app`
 
