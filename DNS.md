@@ -27,7 +27,6 @@
   * [Pi-hole](#pi-hole)
   * [Ubnt EdgeOS](#ubnt-edgeos)
   * [Unbound](#unbound)
-  * [Unbound](#unbound)
   * [systemd-resolved](#systemd-resolved)
   * [YogaDNS](#yogadns)
 
