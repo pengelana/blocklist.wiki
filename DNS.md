@@ -19,7 +19,7 @@
   * [Juniper SRX](#juniper-srx)
   * [Mikrotik](#mikrotik)
   * [OpenWrt](#openwrt)
-  * [pfSense/OPNsense](#pfsense)
+  * [pfSense/OPNsense](#pfsenseopnsense)
   * [Pi-hole](#pi-hole)
   * [Ubnt EdgeOS](#ubnt-edgeos)
   * [Unbound](#unbound)
