@@ -19,7 +19,7 @@
   * [Juniper SRX](#juniper-srx)
   * [Mikrotik](#mikrotik)
   * [OpenWrt](#openwrt)
-  * [pfSense](#pfsense)
+  * [pfSense/OPNsense](#pfsense)
   * [Pi-hole](#pi-hole)
   * [Ubnt EdgeOS](#ubnt-edgeos)
   * [Unbound](#unbound)
@@ -177,7 +177,7 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
 `/etc/init.d/dnsmasq restart`
 
-## pfSense
+## pfSense/OPNsense
 
 - [ ] Linux
 - [ ] MacOS
