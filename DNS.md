@@ -25,9 +25,10 @@
   * [OpenWrt](#openwrt)
   * [pfSense/OPNsense](#pfsenseopnsense)
   * [Pi-hole](#pi-hole)
+  * [systemd-resolved](#systemd-resolved)
+  * [Technitium DNS Server](#technitium-dns-server)
   * [Ubnt EdgeOS](#ubnt-edgeos)
   * [Unbound](#unbound)
-  * [systemd-resolved](#systemd-resolved)
   * [YogaDNS](#yogadns)
 
 
@@ -229,6 +230,45 @@ Menu > Firewall > NAT > Port Forward
 
 https://docs.pi-hole.net/guides/unbound/
 
+## systemd-resolved
+
+- [x] Linux
+- [ ] MacOS
+- [ ] Windows
+- [ ] Others
+
+### Howto:
+
+edit `/etc/systemd/resolved.conf`, change `DNS=` as below:
+
+~~~
+[Resolve]
+DNS=174.138.21.128:5003
+~~~
+
+Restart systemd-resolved:
+
+`systemctl restart systemd-resolve`
+
+Check status:
+
+`resolvectl status`
+
+https://www.freedesktop.org/software/systemd/man/resolved.conf.html
+
+## Technitium DNS Server
+
+- [x] Linux
+- [x] MacOS
+- [x] Windows
+- [x] Others
+
+### Howto:
+
+<img src="https://user-images.githubusercontent.com/787301/98113988-79817680-1edf-11eb-9701-b9518a6a4c4b.jpg" height="376" width="800">
+
+https://blog.technitium.com/2018/06/configuring-dns-server-for-privacy.html
+
 ## Ubnt EdgeOS
 
 - [ ] Linux
@@ -280,32 +320,6 @@ forward-zone:
 ~~~
 
 https://wiki.alpinelinux.org/wiki/Setting_up_unbound_DNS_server
-
-## systemd-resolved
-
-- [x] Linux
-- [ ] MacOS
-- [ ] Windows
-- [ ] Others
-
-### Howto:
-
-edit `/etc/systemd/resolved.conf`, change `DNS=` as below:
-
-~~~
-[Resolve]
-DNS=174.138.21.128:5003
-~~~
-
-Restart systemd-resolved:
-
-`systemctl restart systemd-resolve`
-
-Check status:
-
-`resolvectl status`
-
-https://www.freedesktop.org/software/systemd/man/resolved.conf.html
 
 ## YogaDNS
 
