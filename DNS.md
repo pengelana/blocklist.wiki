@@ -84,7 +84,7 @@ https://github.com/AdguardTeam/dnsproxy
 
 https://adguard.com/en/blog/in-depth-review-adguard-home.html#dns
 
-## Dnsmasq
+## [Dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html)
 
 - [x] Linux
 - [x] MacOS
@@ -145,7 +145,7 @@ destination {
 
 ~~~
 
-## Mikrotik
+## [Mikrotik](https://mikrotik.com/)
 
 - [x] Linux
 - [ ] MacOS
@@ -162,7 +162,7 @@ In `/ip firewall nat`
 
 https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
-## Openwrt
+## [Openwrt](https://openwrt.org/)
 
 - [x] Linux
 - [ ] MacOS
@@ -181,7 +181,7 @@ https://wiki.mikrotik.com/wiki/Force_users_to_use_specified_DNS_server
 
 `/etc/init.d/dnsmasq restart`
 
-## pfSense/OPNsense
+## [pfSense](https://www.pfsense.org/)/[OPNsense](https://opnsense.org/)
 
 - [ ] Linux
 - [ ] MacOS
