@@ -42,7 +42,7 @@
 
 # Configuration
 
-## Acrylic DNS Proxy
+## [Acrylic DNS Proxy](https://mayakron.altervista.org/support/acrylic/Home.htm)
 
 - [ ] Linux
 - [ ] MacOS
@@ -58,7 +58,7 @@ PrimaryServerPort=5003
 
 https://mayakron.altervista.org/support/acrylic/Configuration.htm
 
-## Adguard dnsproxy
+## [Adguard dnsproxy](https://github.com/AdguardTeam/dnsproxy)
 
 - [x] Linux
 - [x] MacOS
@@ -71,7 +71,7 @@ https://mayakron.altervista.org/support/acrylic/Configuration.htm
 
 https://github.com/AdguardTeam/dnsproxy
 
-## Adguard Home
+## [Adguard Home](https://github.com/AdguardTeam/AdguardHome)
 
 - [x] Linux
 - [x] MacOS
@@ -256,7 +256,7 @@ Check status:
 
 https://www.freedesktop.org/software/systemd/man/resolved.conf.html
 
-## Technitium DNS Server
+## [Technitium DNS Server](https://technitium.com/dns/)
 
 - [x] Linux
 - [x] MacOS
@@ -304,7 +304,7 @@ commit & save configuration
 
 https://help.ui.com/hc/en-us/articles/115010913367-EdgeRouter-DNS-Forwarding-Setup-and-Options
 
-## Unbound
+## [Unbound](https://www.nlnetlabs.nl/projects/unbound/about/)
 
 - [x] Linux
 - [x] MacOS
@@ -321,7 +321,7 @@ forward-zone:
 
 https://wiki.alpinelinux.org/wiki/Setting_up_unbound_DNS_server
 
-## YogaDNS
+## [YogaDNS](https://www.yogadns.com/)
 
 - [ ] Linux
 - [ ] MacOS
