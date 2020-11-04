@@ -213,9 +213,9 @@ Menu > Firewall > NAT > Port Forward
  - Redirect target port: `Others` `5003`
  - Save
 
- <img src="https://user-images.githubusercontent.com/787301/97931443-91a2aa00-1da8-11eb-9d38-b4db404a5d4f.png">
+<a href="https://user-images.githubusercontent.com/787301/97931443-91a2aa00-1da8-11eb-9d38-b4db404a5d4f.png"><img src="https://user-images.githubusercontent.com/787301/97931443-91a2aa00-1da8-11eb-9d38-b4db404a5d4f.png"></a>
 
- <img src="https://user-images.githubusercontent.com/787301/97931665-12fa3c80-1da9-11eb-8f4b-79577660c693.png">
+<a href="https://user-images.githubusercontent.com/787301/97931665-12fa3c80-1da9-11eb-8f4b-79577660c693.png"><img src="https://user-images.githubusercontent.com/787301/97931665-12fa3c80-1da9-11eb-8f4b-79577660c693.png"></a>
 
 ## Pi-hole
 
@@ -265,7 +265,7 @@ https://www.freedesktop.org/software/systemd/man/resolved.conf.html
 
 ### Howto:
 
-<img src="https://user-images.githubusercontent.com/787301/98113988-79817680-1edf-11eb-9701-b9518a6a4c4b.jpg" height="376" width="800">
+<a href="https://user-images.githubusercontent.com/787301/98113988-79817680-1edf-11eb-9701-b9518a6a4c4b.jpg"><img src="https://user-images.githubusercontent.com/787301/98113988-79817680-1edf-11eb-9701-b9518a6a4c4b.jpg"></a>
 
 https://blog.technitium.com/2018/06/configuring-dns-server-for-privacy.html
 
