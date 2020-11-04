@@ -217,7 +217,7 @@ Menu > Firewall > NAT > Port Forward
 
 <a href="https://user-images.githubusercontent.com/787301/97931665-12fa3c80-1da9-11eb-8f4b-79577660c693.png"><img src="https://user-images.githubusercontent.com/787301/97931665-12fa3c80-1da9-11eb-8f4b-79577660c693.png"></a>
 
-## Pi-hole
+## [Pi-hole](https://pi-hole.net/)
 
 - [x] Linux
 - [x] MacOS
@@ -230,7 +230,7 @@ Menu > Firewall > NAT > Port Forward
 
 https://docs.pi-hole.net/guides/unbound/
 
-## systemd-resolved
+## [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.service.html)
 
 - [x] Linux
 - [ ] MacOS
@@ -269,7 +269,7 @@ https://www.freedesktop.org/software/systemd/man/resolved.conf.html
 
 https://blog.technitium.com/2018/06/configuring-dns-server-for-privacy.html
 
-## Ubnt EdgeOS
+## [Ubnt EdgeOS](https://www.ui.com/edgemax/edgerouter/)
 
 - [ ] Linux
 - [ ] MacOS
