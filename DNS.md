@@ -213,9 +213,9 @@ Menu > Firewall > NAT > Port Forward
  - Redirect target port: `Others` `5003`
  - Save
 
- <img src="https://user-images.githubusercontent.com/787301/97931443-91a2aa00-1da8-11eb-9d38-b4db404a5d4f.png" height="825" width="1024">
+ <img src="https://user-images.githubusercontent.com/787301/97931443-91a2aa00-1da8-11eb-9d38-b4db404a5d4f.png" height="967" width="1200">
 
- <img src="https://user-images.githubusercontent.com/787301/97931665-12fa3c80-1da9-11eb-8f4b-79577660c693.png" height="228" width="1024">
+ <img src="https://user-images.githubusercontent.com/787301/97931665-12fa3c80-1da9-11eb-8f4b-79577660c693.png" height="267" width="1200">
 
 ## Pi-hole
 
