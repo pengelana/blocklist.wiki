@@ -113,7 +113,7 @@ options trust-ad
 
 http://www.thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html
 
-## Juniper SRX
+## [Juniper SRX](https://www.juniper.net/us/en/products-services/security/srx-series/)
 
 - [ ] Linux
 - [ ] MacOS
