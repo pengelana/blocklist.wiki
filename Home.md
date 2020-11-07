@@ -6,7 +6,8 @@
 
 <p align="center">
 Block over <a href="https://github.com/pengelana/blocklist/blob/master/domain.txt">275K</a> Ads, Ad-Tracking, Malware and Phising domains.
-No Logging - No EDNS Client Subnet - DNSSEC Validation - Free!
+<br>
+<b>No Logging - No EDNS Client Subnet - DNSSEC Validation - Free!</b>
 <br><br>
 IPv4: <b>174.138.21.128</b> port <b>53</b> or port <b>5003</b>
 <br>
