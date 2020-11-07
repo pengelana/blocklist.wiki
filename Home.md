@@ -11,7 +11,7 @@ Block over <a href="https://github.com/pengelana/blocklist/blob/master/domain.tx
 <br><br>
 IPv4: <b>174.138.21.128</b> port <b>53</b> or port <b>5003</b>
 <br>
-IPv6: <b>[2400:6180:0:d0::5f6e:4001]<b> port <b>53</b> or port <b>5003</b>
+IPv6: <b>[2400:6180:0:d0::5f6e:4001]</b> port <b>53</b> or port <b>5003</b>
 </p>
 
 ***
