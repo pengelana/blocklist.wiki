@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://twitter.com/tomfishburne/status/932283592427765761?s=20"><img src="https://user-images.githubusercontent.com/787301/97777510-b67dfe00-1bab-11eb-96c0-9ab67f5c901a.jpg"></a>
+<a href="https://twitter.com/tomfishburne/status/932283592427765761?s=20" alt="bad ad-block!"><img src="https://user-images.githubusercontent.com/787301/97777510-b67dfe00-1bab-11eb-96c0-9ab67f5c901a.jpg"></a>
 </p>
 
 ***
