@@ -15,6 +15,7 @@
 * [Android](#android)
   * [Android 9 (Pie)](#android-9-pie)
   * [Nebulo](#nebulo)
+* [iOS (iPhone/iPad)](#ios-iphoneipad)
 * [Stubby](#Stubby)
 * [Unbound](#Unbound)
 * [GL.iNet](#glinet-router) Router
@@ -48,6 +49,23 @@
 
 ![index](https://user-images.githubusercontent.com/787301/65693857-88c0ae80-e0a7-11e9-969f-4fa64ad0c3d5.jpg)
 
+## iOS (iPhone/iPad)
+
+### [iOS 14/iPadOS 14](https://github.com/pengelana/blocklist/tree/master/iOS)
+
+* Download `DNS-over-TLS` Profile from [Github](https://github.com/pengelana/blocklist/blob/master/iOS/dot.tiar.app-signed.mobileconfig)
+
+* tap `View raw` - `Allow`
+
+<a href="https://user-images.githubusercontent.com/787301/103453740-0d24c700-4d18-11eb-9d98-acd0f0884c73.jpg"><img src="https://user-images.githubusercontent.com/787301/103453740-0d24c700-4d18-11eb-9d98-acd0f0884c73.jpg"></a>
+
+* Go to `Settings` - `General` - `Profile` - `Tiarap DNS over TLS` then tap `Install`
+
+<a href="https://user-images.githubusercontent.com/787301/103453785-74427b80-4d18-11eb-8b3f-ab50639aa713.png"><img src="https://user-images.githubusercontent.com/787301/103453785-74427b80-4d18-11eb-8b3f-ab50639aa713.png"></a>
+
+* Go to `Settings` - `VPN & Network` - `DNS`
+
+<a href="https://user-images.githubusercontent.com/787301/103453803-9936ee80-4d18-11eb-9c4f-cdcbfec587b2.png"><img src="https://user-images.githubusercontent.com/787301/103453803-9936ee80-4d18-11eb-9c4f-cdcbfec587b2.png"></a>
 
 ## [Stubby](https://dnsprivacy.org/wiki/display/DP/DNS+Privacy+Daemon+-+Stubby)
 
