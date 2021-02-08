@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://twitter.com/tomfishburne/status/792744498551934979?s=20"><img src="https://user-images.githubusercontent.com/787301/97933825-cca7dc00-1dae-11eb-8fe6-d93204451cf0.jpg"></a>
+<a href="https://xkcd.com/1269/"><img src="https://user-images.githubusercontent.com/787301/107195020-c53a4380-6a2b-11eb-9529-2e84d53b1a1a.png"></a>
 </p>
 
 # Name
