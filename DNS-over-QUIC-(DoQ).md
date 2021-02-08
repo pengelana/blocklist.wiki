@@ -55,6 +55,8 @@ https://github.com/AdguardTeam/dnsproxy
 
 `quic://doh.tiar.app`
 
+<a href="https://user-images.githubusercontent.com/787301/107220992-004d6e80-6a4e-11eb-99a9-928574db17ad.png"><img src="https://user-images.githubusercontent.com/787301/107220992-004d6e80-6a4e-11eb-99a9-928574db17ad.png"></a>
+
 https://adguard.com/en/adguard-ios-pro/overview.html
 https://adguard.com/en/adguard-android/overview.html
 https://adguard.com/en/adguard-ios/overview.html
