@@ -17,7 +17,7 @@
 * [Configuration](#configuration)
 
   * [Adguard dnsproxy](#adguard-dnsproxy)
-  * [Adguard Pro/Premium](#adguard-pro-premium)
+  * [Adguard Pro/Premium](#adguard-propremium)
 
 ## Features
 
