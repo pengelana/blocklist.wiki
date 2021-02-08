@@ -6,8 +6,9 @@
 
 `quic://doh.tiar.app`
 
-
-`sdns://BAMAAAAAAAAAEjE3NC4xMzguMjkuMTc1Ojc4NCA-GhoPbFPz6XpJLVcIS1uYBwWe4FerFQWHb9g_2j24OAxkb2gudGlhci5hcHA`
+~~~
+sdns://BAMAAAAAAAAAEjE3NC4xMzguMjkuMTc1Ojc4NCA-GhoPbFPz6XpJLVcIS1uYBwWe4FerFQWHb9g_2j24OAxkb2gudGlhci5hcHA
+~~~
 
 
 ## Table of Contents
