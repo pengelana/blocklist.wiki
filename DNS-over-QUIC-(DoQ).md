@@ -17,6 +17,7 @@
 * [Configuration](#configuration)
 
   * [Adguard dnsproxy](#adguard-dnsproxy)
+  * [Adguard Pro/Premium](#adguard-pro-premium)
 
 ## Features
 
@@ -43,7 +44,7 @@ DNS-over-QUIC upstream and listen on `127.0.0.1` port `53`
 https://github.com/AdguardTeam/dnsproxy
 
 
-## [Adguard Pro](https://github.com/AdguardTeam/dnsproxy)
+## [Adguard Pro/Premium](https://github.com/AdguardTeam/dnsproxy)
 
 - [x] iOS
 - [x] iPadOS
