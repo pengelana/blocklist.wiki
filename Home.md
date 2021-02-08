@@ -21,8 +21,11 @@ IPv6: <b>[2400:6180:0:d0::5f6e:4001]</b> port <b>53</b> or port <b>5003</b>
 
 ### [DNS](https://github.com/pengelana/blocklist/wiki/DNS)
 
+### [DNSCrypt](https://github.com/pengelana/blocklist/wiki/DNSCrypt)
+
 ### [DNS over HTTPS](https://github.com/pengelana/blocklist/wiki/DNS-over-HTTPS-(DoH))
+
+### [DNS over QUIC](https://github.com/pengelana/blocklist/wiki/DNS-over-QUIC-(DoQ))
 
 ### [DNS over TLS](https://github.com/pengelana/blocklist/wiki/DNS-over-TLS-(DoT))
 
-### [DNSCrypt](https://github.com/pengelana/blocklist/wiki/DNSCrypt)

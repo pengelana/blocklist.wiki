@@ -21,7 +21,6 @@
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
   * [dnscrypt-proxy](#dnscrypt-proxy-1)
-* [See also](#see-also)
 
 ## Features
 
