@@ -14,6 +14,10 @@
 
 * [Features](#features)
 
+* [Configuration](#configuration)
+
+  * [Adguard dnsproxy](#adguard-dnsproxy)
+
 ## Features
 
 - [x] Filter: Ad, Ad-tracking and Malware (AdBlock)
@@ -23,3 +27,33 @@
 - [x] Free
 
 
+## [Adguard dnsproxy](https://github.com/AdguardTeam/dnsproxy)
+
+- [x] Linux
+- [x] MacOS
+- [x] Windows
+- [x] Others
+
+### Howto:
+
+`./dnsproxy -u quic://doh.tiar.app`
+
+DNS-over-QUIC upstream and listen on `127.0.0.1` port `53`
+
+https://github.com/AdguardTeam/dnsproxy
+
+
+## [Adguard Pro](https://github.com/AdguardTeam/dnsproxy)
+
+- [x] iOS
+- [x] iPadOS
+- [x] Android
+- [x] Others
+
+### Howto:
+
+`quic://doh.tiar.app`
+
+https://adguard.com/en/adguard-ios-pro/overview.html
+https://adguard.com/en/adguard-android/overview.html
+https://adguard.com/en/adguard-ios/overview.html
