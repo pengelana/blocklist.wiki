@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://xkcd.com/1269/"><img src="https://user-images.githubusercontent.com/787301/107195020-c53a4380-6a2b-11eb-9529-2e84d53b1a1a.png"></a>
+<a href="https://twitter.com/turnoff_us/status/1232371820638146560"><img src="https://pbs.twimg.com/media/ERpDnUWWoAIGijo?format=png&name=small"></a>
 </p>
 
 # Name
@@ -18,6 +18,7 @@ sdns://BAMAAAAAAAAAEjE3NC4xMzguMjkuMTc1Ojc4NCA-GhoPbFPz6XpJLVcIS1uYBwWe4FerFQWHb
 * [Configuration](#configuration)
 
   * [Adguard dnsproxy](#adguard-dnsproxy)
+  * [Adguard Home](#adguard-home)
   * [Adguard Pro/Premium](#adguard-propremium)
 
 ## Features
@@ -45,7 +46,21 @@ DNS-over-QUIC upstream and listen on `127.0.0.1` port `53`
 https://github.com/AdguardTeam/dnsproxy
 
 
-## [Adguard Pro/Premium](https://github.com/AdguardTeam/dnsproxy)
+## [Adguard Home](https://adguard.com/en/adguard-home/overview.html)
+
+- [x] Linux
+- [x] MacOS
+- [x] Windows
+- [x] Others
+
+### Howto:
+
+`quic://doh.tiar.app`
+
+<a href="https://user-images.githubusercontent.com/787301/108207445-b86fcb00-7162-11eb-98bb-6aafd5ef76d1.png"><img src="https://user-images.githubusercontent.com/787301/108207445-b86fcb00-7162-11eb-98bb-6aafd5ef76d1.png"></a>
+
+
+## [Adguard Pro/Premium](https://adguard.com/en/adguard-ios-pro/overview.html)
 
 - [x] iOS
 - [x] iPadOS
