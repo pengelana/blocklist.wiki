@@ -15,7 +15,8 @@
 * [Android](#android)
   * [Android 9 (Pie)](#android-9-pie)
   * [Nebulo](#nebulo)
-* [iOS (iPhone/iPad)](#ios-iphoneipad)
+* [iOS (iPhone/iPad/MacOS)](#ios-iphoneipadmacos)
+  * [iOS 14/iPadOS 14/MacOS](#ios-14ipados-14macos)
 * [Stubby](#Stubby)
 * [Unbound](#Unbound)
 * [GL.iNet](#glinet-router) Router
@@ -49,9 +50,9 @@
 
 ![index](https://user-images.githubusercontent.com/787301/65693857-88c0ae80-e0a7-11e9-969f-4fa64ad0c3d5.jpg)
 
-## iOS (iPhone/iPad)
+## iOS (iPhone/iPad/MacOS)
 
-### [iOS 14/iPadOS 14](https://github.com/pengelana/blocklist/tree/master/iOS)
+### [iOS 14/iPadOS 14/MacOS](https://github.com/pengelana/blocklist/tree/master/iOS)
 
 * Download `DNS-over-TLS` Profile from [Github](https://github.com/pengelana/blocklist/blob/master/iOS/dot.tiar.app-signed.mobileconfig)
 
