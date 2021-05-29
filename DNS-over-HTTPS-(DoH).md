@@ -14,8 +14,9 @@
 * [Android](#android)
   * [Intra](#intra-app)
   * [Nebulo](#nebulo)
-* [iOS (iPhone/iPad)](#ios-iphoneipad)
-  * [iOS 14/iPadOS 14](#ios-iphoneipad)
+* [iOS (iPhone/iPad/MacOS)](#ios-iphoneipadmacos)
+  * [DNSecure](#dnsecure)
+  * [iOS 14/iPadOS 14](#ios-14ipados-14)
   * [DNSCloack](#dnscloack)
   * [Morhill DoH Switcher](#morhill-doh-switcher)
 * [Chrome](#chrome)
@@ -23,7 +24,6 @@
 * [Linux](#linux)
   * [dnscrypt-proxy](#dnscrypt-proxy)
   * [~~Cloudflared~~](#cloudflared)
-* [MacOS](#macos)
 * [OpenWrt](#openwrt)
 * [Pi-hole](#pi-hole)
 * [Windows](#windows)
@@ -63,7 +63,26 @@
 
 ![image](https://user-images.githubusercontent.com/787301/65695842-d8ed4000-e0aa-11e9-9d66-521522c4ac32.png)
 
-## iOS (iPhone/iPad)
+## iOS (iPhone/iPad/MacOS)
+
+## [DNSecure](https://apps.apple.com/us/app/dnsecure/id1533413232)
+
+* [Download `DNSecure`](https://apps.apple.com/us/app/dnsecure/id1533413232) from App Store.
+
+* Tap + and then select `DNS-over-HTTPS`
+
+* Name: `doh.tiar.app` then tap `return`
+
+* Server URL: `https://doh.tiar.app/dns-query` or `https://doh.tiarap.org/dns-query` then tap `return`
+
+![1](https://user-images.githubusercontent.com/787301/120061967-3c0a5380-c092-11eb-902a-86d3e311e5e2.jpg)
+
+* Tap `Use This Server`
+
+* Go to `Settings` - `VPN & Network` - `DNS` then select `DNSecure` to activate
+
+![2](https://user-images.githubusercontent.com/787301/120061998-60663000-c092-11eb-8eee-612a1f86c632.jpg)
+
 
 ### [iOS 14/iPadOS 14](https://github.com/pengelana/blocklist/tree/master/iOS)
 
@@ -132,13 +151,6 @@ From drop down menu, choose `Tiarap` then click OK.
 
 **[dns.google is not compatible with "cloudflared" #113](https://github.com/cloudflare/cloudflared/issues/113)**
 
-## MacOS
-
-### dnscrypt-proxy
-
-  [Installing dnscrypt-proxy on macOS](https://github.com/jedisct1/dnscrypt-proxy/wiki/Installation-macOS) 
-
-[dnscrypt-proxy config file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v2)
 
 ## OpenWrt
 ### dnscrypt-proxy
