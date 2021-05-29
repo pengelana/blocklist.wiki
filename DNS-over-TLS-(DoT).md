@@ -16,6 +16,7 @@
   * [Android 9 (Pie)](#android-9-pie)
   * [Nebulo](#nebulo)
 * [iOS (iPhone/iPad/MacOS)](#ios-iphoneipadmacos)
+  * [DNSecure](#dnsecure)
   * [iOS 14/iPadOS 14/MacOS](#ios-14ipados-14macos)
 * [Stubby](#Stubby)
 * [Unbound](#Unbound)
@@ -49,6 +50,24 @@
 
 
 ![index](https://user-images.githubusercontent.com/787301/65693857-88c0ae80-e0a7-11e9-969f-4fa64ad0c3d5.jpg)
+
+## [DNSecure](https://apps.apple.com/us/app/dnsecure/id1533413232)
+
+* [Download `DNSecure`](https://apps.apple.com/us/app/dnsecure/id1533413232) from App Store.
+
+* Tap + and then select `DNS-over-TLS`
+
+* Name: `dot.tiar.app` then tap `return`
+
+* Server URL: `dot.tiar.app` then tap `return`
+
+![1](https://user-images.githubusercontent.com/787301/120063074-fea8c480-c097-11eb-8fae-460e3f8180c0.jpg)
+
+* Tap `Use This Server`
+
+* Go to `Settings` - `VPN & Network` - `DNS` then select `DNSecure` to activate
+
+![2](https://user-images.githubusercontent.com/787301/120061998-60663000-c092-11eb-8eee-612a1f86c632.jpg)
 
 ## iOS (iPhone/iPad/MacOS)
 
