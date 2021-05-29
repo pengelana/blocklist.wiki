@@ -8,6 +8,7 @@
 
 `https://doh.tiar.app/dns-query`
 
+
 ## Table of Contents
 
 * [Features](#features)
@@ -29,6 +30,7 @@
 * [Windows](#windows)
   * [dnscrypt-proxy](#dnscrypt-proxy-1)
 
+
 ## Features
 
 - [x] Filter: Ad, Ad-tracking and Malware (AdBlock)
@@ -36,6 +38,7 @@
 - [x] No EDNS Client Subnet (ECS)
 - [x] No logs
 - [x] Free
+
 
 ## Android
 
@@ -46,8 +49,11 @@
 `URL: https://doh.tiar.app/dns-query`
 
 ![Imgur](https://i.imgur.com/GccGCkH.jpg)
+
 ![Imgur](https://i.imgur.com/YcAVmgV.jpg)
+
 ![Imgur](https://i.imgur.com/ajiX3fb.jpg)
+
 
 ### [Nebulo](https://play.google.com/store/apps/details?id=com.frostnerd.smokescreen&hl=en_US)
 
@@ -62,6 +68,7 @@
 ![image](https://user-images.githubusercontent.com/787301/65696204-6892ee80-e0ab-11e9-8e3d-c54d15e9e540.png)
 
 ![image](https://user-images.githubusercontent.com/787301/65695842-d8ed4000-e0aa-11e9-9d66-521522c4ac32.png)
+
 
 ## iOS (iPhone/iPad/MacOS)
 
@@ -98,6 +105,7 @@
 
 ![3](https://user-images.githubusercontent.com/787301/95648121-75904d80-0b07-11eb-890a-38b34bd108b1.png)
 
+
 ### [DNSCloack](https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8)
 
 ![Imgur](https://i.imgur.com/9grJVjA.jpg)
@@ -106,6 +114,7 @@
 ### [Morhill DoH Switcher](https://itunes.apple.com/us/app/morhill-doh-switcher/id1451319401)
 
 ![Imgur](https://i.imgur.com/rXLl8cd.png)
+
 
 ## Chrome
 
@@ -137,6 +146,7 @@ From drop down menu, choose `Tiarap` then click OK.
 
 ![Screen Shot 2020-01-09 at 9 10 57 PM](https://user-images.githubusercontent.com/787301/72071077-ee1e6f80-3325-11ea-98a1-c84f3669b707.png)
 
+
 ## Linux
 ### dnscrypt-proxy
 
@@ -167,6 +177,7 @@ https://docs.pi-hole.net/guides/dns-over-https/
 [dnscrypt-proxy config file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v2)
 
 ![Pi-hole](https://docs.pi-hole.net/images/DoHConfig.png)
+
 
 ## Windows
 
