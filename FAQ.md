@@ -116,7 +116,7 @@ Tiarap hanya bisa digunakan oleh orang-orang yang niatnya baik.
 
 ## 20. Tiarap dibiayai oleh siapa?
 
-lihat pernyataan [sebelumnya](#siapa-pemilik-tiarap).
+lihat pernyataan [sebelumnya](#9-siapa-pemilik-tiarap).
 
 
 ## 21. Boleh tau password admin Tiarap?
