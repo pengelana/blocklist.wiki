@@ -28,7 +28,8 @@
 20. [Tiarap dibiayai oleh siapa?](#20-tiarap-dibiayai-oleh-siapa)
 21. [Boleh tau password admin Tiarap?](#21-boleh-tau-password-admin-tiarap)
 22. [Apakah Tiarap berbahaya seperti tulisan artikel berikut?](#22-apakah-tiarap-berbahaya-seperti-tulisan-artikel-berikut)
-23. [Kami tidak percaya pada semua jawaban di atas.](#23-kami-tidak-percaya-pada-semua-jawaban-di-atas)
+23. [Bagaimana jika Tiarap salah ngeblok?](#23-bagaimana-jika-tiarap-salah-ngeblok)
+24. [Kami tidak percaya pada semua jawaban di atas.](#24-kami-tidak-percaya-pada-semua-jawaban-di-atas)
 
 
 ## 1. Apa itu Tiarap?
@@ -128,7 +129,11 @@ Artikel: _[Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya
 
 `Sudah sepantasnya Penulis artikel tersebut segera nyalon sebagai Presiden Republik.`
 
-## 23. Kami tidak percaya pada semua jawaban di atas.
+## 23. Bagaimana jika Tiarap salah ngeblok?
+
+Tiarap tidak pernah [salah™️](https://github.com/pengelana/blocklist/issues), `Camkan itu!`
+
+## 24. Kami tidak percaya pada semua jawaban di atas.
 
 Memang sudah seharusnya, percaya hanya kepada Tuhan Yang Esa.
 
