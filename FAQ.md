@@ -49,7 +49,7 @@
 
 * [Boleh tau password admin Tiarap?](#boleh-tau-password-admin-tiarap)
 
-* [Apakah Tiarap berbahaya seperti pernyataan berikut?](#apakah-tiarap-berbahaya-seperti-tulisan-artikel-berikut)
+* [Apakah Tiarap berbahaya seperti tulisan artikel berikut?](#apakah-tiarap-berbahaya-seperti-tulisan-artikel-berikut)
 
 * [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
 
