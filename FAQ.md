@@ -5,54 +5,30 @@
 	<a href="https://twitter.com/tomfishburne/status/873927284599554052?s=20" target="_blank"><img src="https://user-images.githubusercontent.com/787301/97881336-3a2b1c80-1d5d-11eb-961d-4e62c6c77fb9.jpg"></a>
 </p>
 
-***
 
 * [Apa itu Tiarap?](#apa-itu-tiarap)
-
 * [DNS Resolver itu apa?](#dns-resolver-itu-apa)
-
 * [Apakah Tiarap ngeblok iklan?](#apakah-tiarap-ngeblok-iklan)
-
 * [Kenapa blok _tracker_?](#kenapa-blok-tracker)
-
 * [Ada berapa banyak _tracker_ yang diblok Tiarap?](#ada-berapa-banyak-tracker-yang-diblok-tiarap)
-
 * [Tapi kok iklan ikut keblok?](#tapi-kok-iklan-ikut-keblok)
-
 * [Tiarap blok _Malware_?](#tiarap-blok-malware)
-
 * [Tiarap katanya bisa hemat paket data, benarkah demikian?](#tiarap-katanya-bisa-hemat-paket-data-benarkah-demikian)
-
 * [Siapa pemilik Tiarap?](#siapa-pemilik-tiarap)
-
 * [Aman gak pake Tiarap di Ponsel?](#aman-gak-pake-tiarap-di-ponsel)
-
 * [Apakah Tiarap bisa membuat koneksi internet saya lebih cepat?](#apakah-tiarap-bisa-membuat-koneksi-internet-saya-lebih-cepat)
-
 * [Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?](#apakah-tujuan-tiarap-buat-bypass-blokir-kominfo)
-
 * [Tiarap ngeblok konten pornografi?](#tiarap-ngeblok-konten-pornografi)
-
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
-
 * [Katanya Tiarap lebih bagus dari Google & Cloudflare?](#katanya-tiarap-lebih-bagus-dari-google--cloudflare)
-
 * [Apakah Tiarap gratis?](#apakah-tiarap-gratis)
-
 * [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
-
 * [Gimana cara mengetahui Ponsel/Komputer saya telah terkoneksi dengan Tiarap?](#gimana-cara-mengetahui-ponselkomputer-saya-telah-terkoneksi-dengan-tiarap)
-
 * [Kenapa Ponsel/Komputer Saya tidak bisa terkoneksi ke Tiarap?](#kenapa-ponselkomputer-saya-tidak-bisa-terkoneksi-ke-tiarap)
-
 * [Tiarap dibiayai oleh siapa?](#tiarap-dibiayai-oleh-siapa)
-
 * [Boleh tau password admin Tiarap?](#boleh-tau-password-admin-tiarap)
-
 * [Apakah Tiarap berbahaya seperti tulisan artikel berikut?](#apakah-tiarap-berbahaya-seperti-tulisan-artikel-berikut)
-
 * [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
-
 
 
 ## Apa itu Tiarap?
@@ -155,4 +131,5 @@ Artikel: [Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya]
 ## Kami tidak percaya pada semua jawaban di atas.
 
 Memang sudah seharusnya, percaya hanya kepada Tuhan Yang Esa.
+
 
