@@ -126,7 +126,7 @@ Ada di header HTTP `https://doh.tiar.app`
 
 Artikel: _[Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya](https://rasarab.wordpress.com/2019/04/13/bahaya-menggunakan-dns-dns-tiar-app-doh-tiar-app-atau-dns-sejenisnya/)_
 
-`Sudah sepantasnya Penulis artiket tersebut segera nyalon sebagai Presiden Republik.`
+`Sudah sepantasnya Penulis artikel tersebut segera nyalon sebagai Presiden Republik.`
 
 ## 23. Kami tidak percaya pada semua jawaban di atas.
 
