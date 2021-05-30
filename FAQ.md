@@ -8,27 +8,52 @@
 ***
 
 * [Apa itu Tiarap?](#apa-itu-tiarap)
+
 * [DNS Resolver itu apa?](#dns-resolver-itu-apa)
+
 * [Apakah Tiarap ngeblok iklan?](#apakah-tiarap-ngeblok-iklan)
+
 * [Kenapa blok _tracker_?](#kenapa-blok-tracker)
+
 * [Ada berapa banyak _tracker_ yang diblok Tiarap?](#ada-berapa-banyak-tracker-yang-diblok-tiarap)
+
 * [Tapi kok iklan ikut keblok?](#tapi-kok-iklan-ikut-keblok)
+
 * [Tiarap blok _Malware_?](#tiarap-blok-malware)
+
 * [Tiarap katanya bisa hemat paket data, benarkah demikian?](#tiarap-katanya-bisa-hemat-paket-data-benarkah-demikian)
+
 * [Siapa pemilik Tiarap?](#siapa-pemilik-tiarap)
+
 * [Aman gak pake Tiarap di Ponsel?](#aman-gak-pake-tiarap-di-ponsel)
+
 * [Apakah Tiarap bisa membuat koneksi internet saya lebih cepat?](#apakah-tiarap-bisa-membuat-koneksi-internet-saya-lebih-cepat)
+
 * [Apakah Tujuan Tiarap buat _bypass_ blokir kominfo?](#apakah-tujuan-tiarap-buat-bypass-blokir-kominfo)
+
 * [Tiarap ngeblok konten pornografi?](#tiarap-ngeblok-konten-pornografi)
+
 * [Tiarap itu halal atau haram?](#tiarap-itu-halal-atau-haram)
+
 * [Katanya Tiarap lebih bagus dari Google & Cloudflare?](#katanya-tiarap-lebih-bagus-dari-google--cloudflare)
+
 * [Apakah Tiarap gratis?](#apakah-tiarap-gratis)
+
 * [Gimana cara penggunaannya?](#gimana-cara-penggunaannya)
+
 * [Gimana cara mengetahui Ponsel/Komputer saya telah terkoneksi dengan Tiarap?](#gimana-cara-mengetahui-ponselkomputer-saya-telah-terkoneksi-dengan-tiarap)
+
 * [Kenapa Ponsel/Komputer Saya tidak bisa terkoneksi ke Tiarap?](#kenapa-ponselkomputer-saya-tidak-bisa-terkoneksi-ke-tiarap)
+
 * [Tiarap dibiayai oleh siapa?](#tiarap-dibiayai-oleh-siapa)
+
 * [Boleh tau password admin Tiarap?](#boleh-tau-password-admin-tiarap)
+
+* [Apakah Tiarap berbahaya seperti pernyataan berikut?](#apakah-tiarap-berbahaya-seperti-tulisan-artikel-berikut)
+
 * [Kami tidak percaya pada semua jawaban di atas.](#kami-tidak-percaya-pada-semua-jawaban-di-atas)
+
+
 
 ## Apa itu Tiarap?
 
@@ -112,7 +137,6 @@ hasilnya seperti di bawah ini:
 
 Tiarap hanya bisa digunakan oleh orang-orang yang niatnya baik.
 
-
 ## Tiarap dibiayai oleh siapa?
 
 lihat pernyataan [sebelumnya](#siapa-pemilik-tiarap).
@@ -122,6 +146,13 @@ lihat pernyataan [sebelumnya](#siapa-pemilik-tiarap).
 
 Ada di header HTTP `https://doh.tiar.app`
 
+## Apakah Tiarap berbahaya seperti tulisan artikel berikut?
+
+Artikel: [Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya](https://rasarab.wordpress.com/2019/04/13/bahaya-menggunakan-dns-dns-tiar-app-doh-tiar-app-atau-dns-sejenisnya/)
+
+`Sudah sepantasnya Penulis artiket tersebut segera nyalon sebagai Presiden Republik.`
+
 ## Kami tidak percaya pada semua jawaban di atas.
 
 Memang sudah seharusnya, percaya hanya kepada Tuhan Yang Esa.
+
