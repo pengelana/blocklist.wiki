@@ -124,7 +124,7 @@ Ada di header HTTP `https://doh.tiar.app`
 
 ## 22. Apakah Tiarap berbahaya seperti tulisan artikel berikut?
 
-Artikel: [Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya](https://rasarab.wordpress.com/2019/04/13/bahaya-menggunakan-dns-dns-tiar-app-doh-tiar-app-atau-dns-sejenisnya/)
+Artikel: _[Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya](https://rasarab.wordpress.com/2019/04/13/bahaya-menggunakan-dns-dns-tiar-app-doh-tiar-app-atau-dns-sejenisnya/)_
 
 `Sudah sepantasnya Penulis artiket tersebut segera nyalon sebagai Presiden Republik.`
 
