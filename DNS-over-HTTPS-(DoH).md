@@ -4,9 +4,16 @@
 
 # Name
 
+
 `https://doh.tiarap.org/dns-query` `(cached via Cloudflare)`
 
 `https://doh.tiar.app/dns-query`
+
+---
+
+`IPv4: 174.138.29.175`
+
+`IPv6: 2400:6180:0:d0::5f73:4001`
 
 
 ## Table of Contents
