@@ -4,11 +4,14 @@
 
 # Name
 
-* `dot.tiar.app`
-
+* `dot.tiar.app` or `doh.tiar.app`
+   
 * `IPv4: 174.138.29.175 port 853`
+   - `sdns://AwMAAAAAAAAADjE3NC4xMzguMjkuMTc1AAxkb3QudGlhci5hcHA`
 
 * `IPv6: [2400:6180:0:d0::5f73:4001] port 853`
+   - `sdns://AwMAAAAAAAAAG1syNDAwOjYxODA6MDpkMDo6NWY3Mzo0MDAxXQAMZG90LnRpYXIuYXBw`
+
 
 
 ## Table of Contents
