@@ -23,6 +23,7 @@
 * [iOS (iPhone/iPad/MacOS)](#ios-iphoneipadmacos)
   * [DNSecure](#dnsecure)
   * [iOS 14/iPadOS 14/MacOS](#ios-14ipados-14macos)
+  * [Adguard Pro](#adguard-pro)
 * [Stubby](#Stubby)
 * [Unbound](#Unbound)
 * [GL.iNet](#glinet-router) Router
@@ -42,9 +43,9 @@
 
 ### [Android 9 (Pie)](https://www.android.com/versions/pie-9-0/)
 
-![Imgur](https://i.imgur.com/jINJepw.jpg)
+![1](https://user-images.githubusercontent.com/787301/122766910-a5b60000-d2d4-11eb-8ad9-365813639d90.jpg)
 
-![Imgur](https://i.imgur.com/m71ffji.jpg)
+![2](https://user-images.githubusercontent.com/787301/122766918-a8185a00-d2d4-11eb-8795-475a57f33b50.jpg)
 
 
 ## [Nebulo](https://play.google.com/store/apps/details?id=com.frostnerd.smokescreen&hl=en_SG)
@@ -65,15 +66,15 @@
 
 * [Download `DNSecure`](https://apps.apple.com/us/app/dnsecure/id1533413232) from App Store.
 
-* Tap + and then select `DNS-over-TLS`
+* Select `+` and then select `DNS-over-TLS`
 
-* Name: `dot.tiar.app` then tap `return`
+* Name: `dot.tiar.app` then select `return`
 
-* Server URL: `dot.tiar.app` then tap `return`
+* Server URL: `dot.tiar.app` then select `return`
 
 ![1](https://user-images.githubusercontent.com/787301/120063074-fea8c480-c097-11eb-8fae-460e3f8180c0.jpg)
 
-* Tap `Use This Server`
+* Select `Use This Server`
 
 * Go to `Settings` - `VPN & Network` - `DNS` then select `DNSecure` to activate
 
@@ -84,17 +85,30 @@
 
 * Download `DNS-over-TLS` Profile from [Github](https://github.com/pengelana/blocklist/blob/master/iOS/dot.tiar.app-signed.mobileconfig)
 
-* tap `View raw` - `Allow`
+* Select `View raw` - `Allow`
 
 <a href="https://user-images.githubusercontent.com/787301/103453740-0d24c700-4d18-11eb-9d98-acd0f0884c73.jpg"><img src="https://user-images.githubusercontent.com/787301/103453740-0d24c700-4d18-11eb-9d98-acd0f0884c73.jpg"></a>
 
-* Go to `Settings` - `General` - `Profile` - `Tiarap DNS over TLS` then tap `Install`
+* Go to `Settings` - `General` - `Profile` - `Tiarap DNS over TLS` then select `Install`
 
 <a href="https://user-images.githubusercontent.com/787301/103453785-74427b80-4d18-11eb-8b3f-ab50639aa713.png"><img src="https://user-images.githubusercontent.com/787301/103453785-74427b80-4d18-11eb-8b3f-ab50639aa713.png"></a>
 
 * Go to `Settings` - `VPN & Network` - `DNS`
 
 <a href="https://user-images.githubusercontent.com/787301/103453803-9936ee80-4d18-11eb-9c4f-cdcbfec587b2.png"><img src="https://user-images.githubusercontent.com/787301/103453803-9936ee80-4d18-11eb-9c4f-cdcbfec587b2.png"></a>
+
+
+## [Adguard Pro](https://apps.apple.com/app/adguard-pro-adblock/id1126386264)
+
+* Select ⚙️ Settings - DNS protection  - DNS server
+
+* Select `+` 
+
+* Server name: `dot.tiar.app`
+
+* DNS server address: `sdns://AwMAAAAAAAAADjE3NC4xMzguMjkuMTc1AAxkb3QudGlhci5hcHA`
+
+![adguard-pro](https://user-images.githubusercontent.com/787301/122768626-5ec90a00-d2d6-11eb-97ed-69a30402a070.jpg)
 
 
 ## [Stubby](https://dnsprivacy.org/wiki/display/DP/DNS+Privacy+Daemon+-+Stubby)
