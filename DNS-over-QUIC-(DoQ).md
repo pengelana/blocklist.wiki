@@ -7,7 +7,7 @@
 `quic://doh.tiar.app`
 
 ~~~
-sdns://BAMAAAAAAAAAEjE3NC4xMzguMjkuMTc1Ojc4NCA-GhoPbFPz6XpJLVcIS1uYBwWe4FerFQWHb9g_2j24OAxkb2gudGlhci5hcHA
+sdns://BAMAAAAAAAAAEjE3NC4xMzguMjkuMTc1Ojc4NAAMZG9oLnRpYXIuYXBw
 ~~~
 
 
@@ -69,9 +69,12 @@ https://github.com/AdguardTeam/dnsproxy
 
 ### Howto:
 
-`quic://doh.tiar.app`
+~~~
+sdns://BAMAAAAAAAAAEjE3NC4xMzguMjkuMTc1Ojc4NAAMZG9oLnRpYXIuYXBw
+~~~
 
-<a href="https://user-images.githubusercontent.com/787301/107220992-004d6e80-6a4e-11eb-99a9-928574db17ad.png"><img src="https://user-images.githubusercontent.com/787301/107220992-004d6e80-6a4e-11eb-99a9-928574db17ad.png"></a>
+![1](https://user-images.githubusercontent.com/787301/123511532-5c8af500-d6b4-11eb-8f62-1e5d81cf3bdc.jpg)
+
 
 https://adguard.com/en/adguard-ios-pro/overview.html
 
