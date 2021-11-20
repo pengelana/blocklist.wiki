@@ -286,9 +286,9 @@ Enter configuration mode
 
 `configure`
 
-Set DNS IP `174.138.21.128` and Port `5353`
+Set DNS IP `174.138.21.128` and Port `5003`
 
-`set service dns forwarding options 'server=174.138.21.128#5353'`
+`set service dns forwarding options 'server=174.138.21.128#5003'`
 
 Listen on LAN interface
 
