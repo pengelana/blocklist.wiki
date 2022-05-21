@@ -6,10 +6,15 @@
 
 `quic://doh.tiar.app`
 
+port 784
 ~~~
 sdns://BAMAAAAAAAAAEjE3NC4xMzguMjkuMTc1Ojc4NAAMZG9oLnRpYXIuYXBw
 ~~~
 
+port 853
+~~~
+sdns://BAMAAAAAAAAAEjE3NC4xMzguMjkuMTc1Ojg1MwAMZG9oLnRpYXIuYXBw
+~~~
 
 ## Table of Contents
 
