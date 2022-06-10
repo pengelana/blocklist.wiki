@@ -121,7 +121,7 @@ lihat pernyataan [sebelumnya](#9-siapa-pemilik-tiarap).
 
 ## 21. Boleh ikutan nyumbang?
 
-Saat ini kami tidak menerima [sumbangan](https://github.com/sponsors/pengelana) berupa ide, ilmu (hitam, abu-abu ataupun putih) apalagi omongan kasak-kusuk.
+Saat ini tidak menerima [sumbangan](https://github.com/sponsors/pengelana) berupa ide, ilmu (hitam, abu-abu ataupun putih) apalagi omongan kasak-kusuk.
 
 ## 22. Boleh tau password admin Tiarap?
 
