@@ -26,10 +26,11 @@
 18. [Gimana cara mengetahui Ponsel/Komputer saya telah terkoneksi dengan Tiarap?](#18-gimana-cara-mengetahui-ponselkomputer-saya-telah-terkoneksi-dengan-tiarap)
 19. [Kenapa Ponsel/Komputer Saya tidak bisa terkoneksi ke Tiarap?](#19-kenapa-ponselkomputer-saya-tidak-bisa-terkoneksi-ke-tiarap)
 20. [Tiarap dibiayai oleh siapa?](#20-tiarap-dibiayai-oleh-siapa)
-21. [Boleh tau password admin Tiarap?](#21-boleh-tau-password-admin-tiarap)
-22. [Apakah Tiarap berbahaya seperti tulisan artikel berikut?](#22-apakah-tiarap-berbahaya-seperti-tulisan-artikel-berikut)
-23. [Bagaimana jika Tiarap salah ngeblok?](#23-bagaimana-jika-tiarap-salah-ngeblok)
-24. [Kami tidak percaya pada semua jawaban di atas.](#24-kami-tidak-percaya-pada-semua-jawaban-di-atas)
+21. [Boleh ikut menyumbang?](#21-boleh-ikutan-nyumbang)
+22. [Boleh tau password admin Tiarap?](#22-boleh-tau-password-admin-tiarap)
+23. [Apakah Tiarap berbahaya seperti tulisan artikel berikut?](#23-apakah-tiarap-berbahaya-seperti-tulisan-artikel-berikut)
+24. [Bagaimana jika Tiarap salah ngeblok?](#24-bagaimana-jika-tiarap-salah-ngeblok)
+25. [Kami tidak percaya pada semua jawaban di atas.](#25-kami-tidak-percaya-pada-semua-jawaban-di-atas)
 
 
 ## 1. Apa itu Tiarap?
@@ -100,7 +101,7 @@ Tergantung interpretasi Anda terhadap kutipan berikut:
 
 ## 17. Gimana cara penggunaannya?
 
-Silakan baca di laman [berikut](https://github.com/pengelana/blocklist/wiki), katanya kalo rajin membaca bisa.. ah sudahlah!
+Silakan baca di laman [berikut](https://github.com/pengelana/blocklist/wiki), katanya kalo rajin membaca bisa.. `ah sudahlah!`
 
 ## 18. Gimana cara mengetahui Ponsel/Komputer saya telah terkoneksi dengan Tiarap?
 
@@ -118,22 +119,25 @@ Tiarap hanya bisa digunakan oleh orang-orang yang niatnya baik.
 
 lihat pernyataan [sebelumnya](#9-siapa-pemilik-tiarap).
 
+## 21. Boleh ikutan nyumbang?
 
-## 21. Boleh tau password admin Tiarap?
+Saat ini kami tidak menerima [sumbangan](https://github.com/sponsors/pengelana) berupa ide, ilmu (hitam, abu-abu ataupun putih) apalagi omongan kasak-kusuk.
+
+## 22. Boleh tau password admin Tiarap?
 
 Ada di header HTTP `https://doh.tiar.app`
 
-## 22. Apakah Tiarap berbahaya seperti tulisan artikel berikut?
+## 23. Apakah Tiarap berbahaya seperti tulisan artikel berikut?
 
 Artikel: _[Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya](https://rasarab.wordpress.com/2019/04/13/bahaya-menggunakan-dns-dns-tiar-app-doh-tiar-app-atau-dns-sejenisnya/)_
 
 `Sudah sepantasnya Penulis artikel tersebut segera nyalon sebagai Presiden Republik.`
 
-## 23. Bagaimana jika Tiarap salah ngeblok?
+## 24. Bagaimana jika Tiarap salah ngeblok?
 
 Tiarap tidak pernah [salah™️](https://github.com/pengelana/blocklist/issues), `Camkan itu!`
 
-## 24. Kami tidak percaya pada semua jawaban di atas.
+## 25. Kami tidak percaya pada semua jawaban di atas.
 
 Memang sudah seharusnya, percaya hanya kepada Tuhan Yang Esa.
 
