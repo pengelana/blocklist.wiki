@@ -30,8 +30,8 @@
 22. [Boleh tau password admin Tiarap?](#22-boleh-tau-password-admin-tiarap)
 23. [Apakah Tiarap berbahaya seperti tulisan artikel berikut?](#23-apakah-tiarap-berbahaya-seperti-tulisan-artikel-berikut)
 24. [Bagaimana jika Tiarap salah ngeblok?](#24-bagaimana-jika-tiarap-salah-ngeblok)
-25. [Kami tidak percaya pada semua jawaban di atas.](#25-kami-tidak-percaya-pada-semua-jawaban-di-atas)
-26. [Daftar Tulisan](#26-daftar-tulisan)
+25. [Daftar Tulisan](#25-daftar-tulisan)
+26. [Kami tidak percaya pada semua jawaban di atas.](#26-kami-tidak-percaya-pada-semua-jawabantulisan-di-atas)
 
 
 ## 1. Apa itu Tiarap?
@@ -138,36 +138,25 @@ Artikel: _[Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya
 
 Tiarap tidak pernah [salah™️](https://github.com/pengelana/blocklist/issues), `Camkan itu!`
 
-## 25. Kami tidak percaya pada semua jawaban di atas.
+## 25. Daftar Tulisan
+
+1. [Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya](https://rasarab.wordpress.com/2019/04/13/bahaya-menggunakan-dns-dns-tiar-app-doh-tiar-app-atau-dns-sejenisnya/)
+2. [Berinternet Sehat Tanpa Iklan](https://ariefbayu.dev/berinternet-sehat-tanpa-iklan-64136e0cd6e9)
+3. [DNS server terbaik bagi netizen Indonesia](https://teletype.in/@ariyadi/DNSserverIndonesia)
+4. [https-dns-proxy (DoH) super mungil](https://teletype.in/@ariyadi/https_dns_proxy)
+5. [https://news.ycombinator.com/item?id=23439779](https://news.ycombinator.com/item?id=23439779)
+6. [Menjaga privasi dan keamanan dalam berinternet](https://notes.dedenf.com/2019/09/menjaga-privasi-dan-keamanan-dalam-berinternet)
+7. [SISTEM MOBILE CLOUD STORAGE DAN DNS AD-BLOCKER UNTUK PERLINDUNGAN PRIVASI DATA PRIBADI](https://dspace.uii.ac.id/bitstream/handle/123456789/30018/15523184%20Hilman%20Maulana.pdf?sequence=1)
+8. [https://catat.net/penyedia-dns-tercepat-dan-terbaik-gratis/](https://catat.net/penyedia-dns-tercepat-dan-terbaik-gratis/)
+9. [Measuring the Accessibility of Domain Name Encryption and Its Impact on Internet Filtering](https://arxiv.org/pdf/2202.00663.pdf)
+10. [Pihole with Dnscrypt-proxy](https://blog.riskiwah.xyz/posts/pihole-with-dnscrypt-proxy/)
+11. [Cara hilangkan iklan dengan DNS over HTTPS](https://lasuardi.com/2021/10/cara-hilangkan-iklan-dengan-dns-over-https/)
+12. [Memblokir iklan dan menembus Internet Positif (Trust+) pada Android Pie](https://www.sterli.net/2019/04/10/memblokir-iklan-dan-menembus-internet-positif-trust-pada-android-pie/)
+13. [Mengaktifkan fitur DoH di Mozilla Firefox](https://jakartadev.org/mengaktifkan-fitur-doh-di-mozilla-firefox/)
+14. [Tutorial Lengkap Cara Menghilangkan Iklan Di Oppo Tanpa Aplikasi](https://tipsgaptek.com/cara-menghilangkan-iklan-di-oppo-tanpa-aplikasi/)
+15. [Cara Membuka Situs Yang Diblokir Tanpa Aplikasi Dengan DNS Pribadi Android Pie+](https://www.opsilain.com/2021/03/cara-membuka-situs-yang-diblokir-tanpa.html)
+
+## 26. Kami tidak percaya pada semua jawaban/tulisan di atas.
 
 Memang sudah seharusnya, percaya hanya kepada Tuhan Yang Esa.
 
-## 26. Daftar Tulisan
-
-1. [Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya](https://rasarab.wordpress.com/2019/04/13/bahaya-menggunakan-dns-dns-tiar-app-doh-tiar-app-atau-dns-sejenisnya/)
-
-2. [Berinternet Sehat Tanpa Iklan](https://ariefbayu.dev/berinternet-sehat-tanpa-iklan-64136e0cd6e9)
-
-3. [DNS server terbaik bagi netizen Indonesia](https://teletype.in/@ariyadi/DNSserverIndonesia)
-
-4. [https-dns-proxy (DoH) super mungil](https://teletype.in/@ariyadi/https_dns_proxy)
-
-5. [https://news.ycombinator.com/item?id=23439779](https://news.ycombinator.com/item?id=23439779)
-
-6. [Menjaga privasi dan keamanan dalam berinternet](https://notes.dedenf.com/2019/09/menjaga-privasi-dan-keamanan-dalam-berinternet)
-
-7. [SISTEM MOBILE CLOUD STORAGE DAN DNS AD-BLOCKER UNTUK PERLINDUNGAN PRIVASI DATA PRIBADI](https://dspace.uii.ac.id/bitstream/handle/123456789/30018/15523184%20Hilman%20Maulana.pdf?sequence=1)
-
-8. [https://catat.net/penyedia-dns-tercepat-dan-terbaik-gratis/](https://catat.net/penyedia-dns-tercepat-dan-terbaik-gratis/)
-
-9. [Measuring the Accessibility of Domain Name Encryption and Its Impact on Internet Filtering](https://arxiv.org/pdf/2202.00663.pdf)
-
-10. [Pihole with Dnscrypt-proxy](https://blog.riskiwah.xyz/posts/pihole-with-dnscrypt-proxy/)
-
-11. [Cara hilangkan iklan dengan DNS over HTTPS](https://lasuardi.com/2021/10/cara-hilangkan-iklan-dengan-dns-over-https/)
-
-12. [Memblokir iklan dan menembus Internet Positif (Trust+) pada Android Pie](https://www.sterli.net/2019/04/10/memblokir-iklan-dan-menembus-internet-positif-trust-pada-android-pie/)
-
-13. [Mengaktifkan fitur DoH di Mozilla Firefox](https://jakartadev.org/mengaktifkan-fitur-doh-di-mozilla-firefox/)
-
-14. [Tutorial Lengkap Cara Menghilangkan Iklan Di Oppo Tanpa Aplikasi](https://tipsgaptek.com/cara-menghilangkan-iklan-di-oppo-tanpa-aplikasi/)
