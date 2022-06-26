@@ -31,6 +31,7 @@
 23. [Apakah Tiarap berbahaya seperti tulisan artikel berikut?](#23-apakah-tiarap-berbahaya-seperti-tulisan-artikel-berikut)
 24. [Bagaimana jika Tiarap salah ngeblok?](#24-bagaimana-jika-tiarap-salah-ngeblok)
 25. [Kami tidak percaya pada semua jawaban di atas.](#25-kami-tidak-percaya-pada-semua-jawaban-di-atas)
+26. [Daftar Tulisan](#26-daftar-tulisan)
 
 
 ## 1. Apa itu Tiarap?
@@ -141,4 +142,12 @@ Tiarap tidak pernah [salah™️](https://github.com/pengelana/blocklist/issues)
 
 Memang sudah seharusnya, percaya hanya kepada Tuhan Yang Esa.
 
+## 26. Daftar Tulisan
+
+1) [Berinternet Sehat Tanpa Iklan](https://ariefbayu.dev/berinternet-sehat-tanpa-iklan-64136e0cd6e9)
+2) [DNS server terbaik bagi netizen Indonesia](https://teletype.in/@ariyadi/DNSserverIndonesia)
+3) [https-dns-proxy (DoH) super mungil](https://teletype.in/@ariyadi/https_dns_proxy)
+4) [https://news.ycombinator.com/item?id=23439779](https://news.ycombinator.com/item?id=23439779)
+5) [Menjaga privasi dan keamanan dalam berinternet](https://notes.dedenf.com/2019/09/menjaga-privasi-dan-keamanan-dalam-berinternet)
+6) [SISTEM MOBILE CLOUD STORAGE DAN DNS AD-BLOCKER UNTUK PERLINDUNGAN PRIVASI DATA PRIBADI](https://dspace.uii.ac.id/bitstream/handle/123456789/30018/15523184%20Hilman%20Maulana.pdf?sequence=1)
 
