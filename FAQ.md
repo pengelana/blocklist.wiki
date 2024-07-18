@@ -48,15 +48,15 @@ Enggak, Tiarap hanya ngeblok _tracker_.
 
 ## 4. Kenapa blok _tracker_?
 
-Elo enggak mau kan lagi googling tukang AC (_Air Conditioners_), tau-tau muka tukang AC-nya nongol di facebook atau instagram (`hellooooooow doubleclick.net!`).
+Karena _tracker_ itu jahat!™️.
 
 ## 5. Ada berapa banyak _tracker_ yang diblok Tiarap?
 
-Sampai hari ini: `262 ribu` domain unik. - `(2020-Sep-01 12:18 SGT)`
+Sampai hari ini: lebih dari `1.2 juta` domain unik. - `(2024-Jul-18 00:00 UTC)`
 
 ## 6. Tapi kok iklan ikut keblok?
 
-Itu kebetulan saja.
+_Itu kebetulan saja_.
 
 ## 7. Tiarap blok _Malware_?
 
@@ -133,6 +133,8 @@ Ada di header HTTP `https://doh.tiar.app`
 Artikel: _[Bahaya Menggunakan DNS dns.tiar.app, doh.tiar.app atau DNS sejenisnya](https://rasarab.wordpress.com/2019/04/13/bahaya-menggunakan-dns-dns-tiar-app-doh-tiar-app-atau-dns-sejenisnya/)_
 
 `Sudah sepantasnya Penulis artikel tersebut segera nyalon sebagai Presiden Republik.`
+
+![image](https://github.com/user-attachments/assets/6a1f0fe7-398f-424e-85da-7918a2dfe69c)
 
 ## 24. Bagaimana jika Tiarap salah ngeblok?
 
