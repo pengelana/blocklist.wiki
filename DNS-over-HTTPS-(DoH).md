@@ -99,7 +99,7 @@
 
 ### [iOS 14/iPadOS 14](https://github.com/pengelana/blocklist/tree/master/iOS)
 
-* Download `DNS-over-HTTPS` Profile from [Github](https://github.com/pengelana/blocklist/blob/master/iOS/doh.tiar.app-signed.mobileconfig)
+* Download `DNS-over-HTTPS` Profile from [Github](https://tiar.app/c/doh-bye.ad-signed.mobileconfig)
 
 ![1](https://user-images.githubusercontent.com/787301/95647892-c69f4200-0b05-11eb-8075-5a427ece3e2e.png)
 
