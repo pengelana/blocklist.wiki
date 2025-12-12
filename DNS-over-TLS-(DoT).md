@@ -85,7 +85,7 @@
 
 ### [iOS 14/iPadOS 14/MacOS](https://github.com/pengelana/blocklist/tree/master/iOS)
 
-* Download `DNS-over-TLS` Profile from [Github](https://github.com/pengelana/blocklist/blob/master/iOS/dot.tiar.app-signed.mobileconfig)
+* Download `DNS-over-TLS` Profile from [Github](https://tiar.app/c/dot-bye.ad-signed.mobileconfig)
 
 * Select `View raw` - `Allow`
 
