@@ -5,7 +5,7 @@
 ***
 
 <p align="center">
-Block over <a href="https://github.com/pengelana/blocklist/blob/master/domain.txt">2.5M</a> Ads, Ad-Tracking, Malware and Phising domains.
+Block over <a href="https://github.com/pengelana/blocklist/tree/master/src">2.5M</a> Ads, Ad-Tracking, Malware and Phising domains.
 <br>
 <b>No Logging - No EDNS Client Subnet - DNSSEC Validation - Free!</b>
 <br><br>
