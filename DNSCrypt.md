@@ -4,9 +4,7 @@
 
 # Name
 
-![dnscrypt](https://user-images.githubusercontent.com/787301/174648904-5fa57b79-6641-42df-8811-ee03724aa898.png)
-
-`2.dnscrypt-cert.dns.tiar.app`
+`2.dnscrypt-cert.tiar.app`
 
 ## Table of Contents
 
@@ -39,23 +37,26 @@
 
 | param         | value         |
 | ------------- |-------------  |
-| provider-name|`2.dnscrypt-cert.dns.tiar.app`|
-| resolver-address|`174.138.21.128`|
-| provider-key |`EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6`|
+| provider-name|`2.dnscrypt-cert.tiar.app`|
+| resolver-address|`174.138.29.175:1443`|
+| provider-key |`0304:251D:71EE:052D:E317:30C8:82D4:248E:3867:0D54:910E:9D4A:4F9A:EFCC:90BB:35EF`|
 
 https://oldwiki.archive.openwrt.org/inbox/dnscrypt
 
 [configuration file](https://github.com/pengelana/blocklist/tree/master/dnscrypt-proxy/v1)
 
-`id-gmail,"id-gmail resolver","id-gmail content blocking","Singapore","",,2,yes,yes,no,174.138.21.128,2.dnscrypt-cert.dns.tiar.app,EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6,`
+`tiar.app,"tiar.app resolver","tiar.app content blocking","Singapore","",,2,yes,yes,no,174.138.29.175:1443,2.dnscrypt-cert.tiar.app,0304:251D:71EE:052D:E317:30C8:82D4:248E:3867:0D54:910E:9D4A:4F9A:EFCC:90BB:35EF,`
 
 
 ### v2:
 
+#### IPv4
 
-`sdns://AQMAAAAAAAAADjE3NC4xMzguMjEuMTI4IO-WgGbo2ZTwZdg-3dMa7u31bYZXRj5KykfN1_6Xw9T2HDIuZG5zY3J5cHQtY2VydC5kbnMudGlhci5hcHA`              
+`sdns://AQMAAAAAAAAAEzE3NC4xMzguMjkuMTc1OjE0NDMgAwQlHXHuBS3jFzDIgtQkjjhnDVSRDp1KT5rvzJC7Ne8YMi5kbnNjcnlwdC1jZXJ0LnRpYXIuYXBw`              
 
-        
+#### IPv6
+ `sdns://AQMAAAAAAAAAIFsyNDAwOjYxODA6MDpkMDo6NWY3Mzo0MDAxXToxNDQzIAMEJR1x7gUt4xcwyILUJI44Zw1UkQ6dSk-a78yQuzXvGDIuZG5zY3J5cHQtY2VydC50aWFyLmFwcA`
+
 ## Android
 
 ### [AdGuard](https://adguard.com/en/article/adblock-for-android.html)
@@ -82,9 +83,9 @@ https://oldwiki.archive.openwrt.org/inbox/dnscrypt
 Add below info:
 
 - Name: `dnscrypt.tiar.app`
-- Provider: `2.dnscrypt-cert.dns.tiar.app`
-- Address: `174.138.21.128`
-- Public Key: `EF96:8066:E8D9:94F0:65D8:3EDD:D31A:EEED:F56D:8657:463E:4ACA:47CD:D7FE:97C3:D4F6`
+- Provider: `2.dnscrypt-cert.tiar.app`
+- Address: `174.138.29.175:1443`
+- Public Key: `0304:251D:71EE:052D:E317:30C8:82D4:248E:3867:0D54:910E:9D4A:4F9A:EFCC:90BB:35EF`
 
 ![Imgur](https://i.imgur.com/BdOexdm.jpg)
 
